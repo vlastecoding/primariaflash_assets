@@ -1,0 +1,369 @@
+{
+  "id": "mondo",
+  "name": "Il mondo e le istituzioni",
+  "pages": "4–9",
+  "blurb": "La Terra e i sei continenti, abitanti, lingue e religioni, l'ONU e i suoi Istituti.",
+  "color": "egeo",
+  "wip": true,
+  "icon": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"32\" cy=\"28\" r=\"18\"/><path d=\"M14 28h36M32 10c-6 5-8 11-8 18s2 13 8 18M32 10c6 5 8 11 8 18s-2 13-8 18\"/><path d=\"M18 44c8 7 20 7 28 0M32 51v7M24 58h16\"/></svg>",
+  "topics": [
+    { "id": "terra", "name": "La Terra" },
+    { "id": "continenti", "name": "I sei continenti" },
+    { "id": "abitanti", "name": "Abitanti, lingue e religioni" },
+    { "id": "diritti", "name": "I diritti umani" },
+    { "id": "onu", "name": "L'ONU" },
+    { "id": "istituti", "name": "Gli Istituti dell'ONU" }
+  ],
+  "cards": [
+    {
+      "topic": "terra",
+      "page": 4,
+      "question": "Perché la Terra, vista dallo spazio, sembra una grande sfera blu?",
+      "answer": "Perché la sua superficie è in gran parte coperta dall'<b>acqua degli oceani</b>.",
+      "explanation": "Se potessi guardare la Terra da un'astronave, vedresti soprattutto il blu del mare. Le terre emerse sono come grandi isole in mezzo all'acqua."
+    },
+    {
+      "topic": "terra",
+      "page": 4,
+      "question": "In quanti continenti sono suddivise le terre emerse?",
+      "answer": "In <b>sei continenti</b>, ognuno con caratteristiche, forme e dimensioni diverse.",
+      "explanation": "Terre emerse vuol dire le terre che stanno fuori dall'acqua, dove si può camminare. Sono divise in sei grandi blocchi: i continenti."
+    },
+    {
+      "topic": "terra",
+      "page": 4,
+      "question": "In che cosa è suddiviso ogni continente? Che cosa li distingue?",
+      "answer": "In <b>Stati</b>, che hanno <b>lingue</b>, <b>religioni</b>, <b>leggi</b> e <b>istituzioni</b> diverse.",
+      "explanation": "Un continente è come un grande condominio e gli Stati sono gli appartamenti: stanno vicini, ma ognuno ha le sue regole e le sue abitudini."
+    },
+    {
+      "topic": "terra",
+      "page": 4,
+      "question": "Quale continente e quale Stato studierai quest'anno?",
+      "answer": "Il continente <b>Europa</b> e, nel dettaglio, l'<b>Italia</b>.",
+      "explanation": "L'Italia è lo Stato in cui viviamo e si trova in Europa. Prima guardi il quadro grande, cioè il mondo e l'Europa, poi ti avvicini all'Italia."
+    },
+    {
+      "topic": "terra",
+      "page": 5,
+      "question": "Chi era Giovanni De Agostini?",
+      "answer": "Un <b>geografo</b> e <b>cartografo</b> italiano, vissuto dal <b>1863</b> al <b>1941</b>.",
+      "explanation": "Il geografo studia la Terra, il cartografo disegna le carte geografiche. De Agostini era tutte e due le cose."
+    },
+    {
+      "topic": "terra",
+      "page": 5,
+      "question": "Che cosa fece Giovanni De Agostini per la cartografia italiana?",
+      "answer": "Contribuì a <b>rinnovarla</b> insieme ad altri studiosi e studiose, introducendo <b>regole scientifiche</b> nel disegno delle carte geografiche.",
+      "explanation": "La cartografia è l'arte di disegnare le carte geografiche. Con regole scientifiche le carte diventano più precise, così chi le usa non si perde."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Quanta parte della superficie terrestre occupano le terre emerse?",
+      "answer": "Circa <b>un terzo</b>.",
+      "explanation": "Immagina di tagliare una torta in tre fette uguali: una sola fetta è terra, le altre due sono acqua."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Che cosa sono i continenti?",
+      "answer": "<b>Grandi estensioni di terra</b> formate da <b>Paesi diversi</b>, considerati un unico blocco per aspetti <b>geografici</b>, <b>culturali</b> e <b>linguistici</b>.",
+      "explanation": "I Paesi di un continente sono diversi tra loro, ma hanno anche cose in comune: il territorio, la storia, a volte le lingue. Per questo li mettiamo insieme."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Quali sono i sei continenti?",
+      "answer": "<b>America</b>, <b>Asia</b>, <b>Europa</b>, <b>Oceania</b>, <b>Africa</b> e <b>Antartide</b>.",
+      "explanation": "Per ricordarli puoi pensare alle iniziali: A, A, E, O, A, A. Quattro cominciano per A, poi ci sono l'Europa e l'Oceania."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Da quali due blocchi è formata l'America? Che cosa li unisce?",
+      "answer": "Dall'<b>America del Nord</b> e dall'<b>America del Sud</b>, uniti da una <b>stretta striscia di terra</b>.",
+      "explanation": "È come un otto disegnato in verticale: due parti grandi, una sopra e una sotto, collegate in mezzo da un passaggio sottile."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Com'è fatta l'America da nord a sud?",
+      "answer": "È molto <b>allungata</b>: si estende moltissimo in <b>latitudine</b>, cioè da nord a sud.",
+      "explanation": "La latitudine indica quanto un luogo è a nord o a sud. Se segui l'America con il dito dall'alto verso il basso, fai un viaggio lunghissimo."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Qual è il continente più vasto e più popolato?",
+      "answer": "L'<b>Asia</b>.",
+      "explanation": "Vasto vuol dire grande come territorio, popolato vuol dire con tante persone. L'Asia vince in tutte e due le gare."
+    },
+    {
+      "topic": "continenti",
+      "page": 6,
+      "question": "Dove si trova la montagna dell'Everest e quanto è alta?",
+      "answer": "In <b>Asia</b>. È alta <b>8849 metri</b>.",
+      "explanation": "L'Asia ospita le vette più alte del mondo. L'Everest è più alto di quasi nove chilometri, come mettere uno sopra l'altro tantissimi grattacieli."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "Dove si trova l'Europa e com'è?",
+      "answer": "Nella <b>fascia temperata boreale</b>. Ha <b>climi e ambienti diversi</b> e, anche se non è molto estesa, è <b>densamente popolata</b>.",
+      "explanation": "Boreale vuol dire del nord. Densamente popolata significa che in poco spazio vivono tante persone, come in una stanza piccola ma piena di gente."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "In quale continente si trova l'Italia?",
+      "answer": "In <b>Europa</b>.",
+      "explanation": "L'Italia è uno degli Stati che formano l'Europa. Quest'anno studierai prima il continente e poi l'Italia nel dettaglio."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "Qual è il continente più piccolo? Che cosa comprende?",
+      "answer": "L'<b>Oceania</b>. Comprende moltissime <b>isole</b> e diversi <b>arcipelaghi</b> sparsi nell'<b>Oceano Pacifico</b>.",
+      "explanation": "Un arcipelago è un gruppo di isole vicine tra loro. Il nome Oceania ti aiuta a ricordare che è un continente in mezzo all'oceano."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "Quale linea attraversa l'Africa? Dove si trovano i deserti?",
+      "answer": "La linea dell'<b>Equatore</b>. Ampie zone <b>desertiche</b> si trovano nelle regioni a <b>nord</b> e a <b>sud</b> del continente.",
+      "explanation": "L'Equatore è una linea immaginaria che divide la Terra in due metà, nord e sud. L'Africa ci sta proprio a cavallo."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "Dove si trova l'Antartide e com'è?",
+      "answer": "Vicino al <b>Polo Sud</b>. È sempre coperta dai <b>ghiacci</b>.",
+      "explanation": "Perennemente vuol dire per sempre, in ogni stagione. In Antartide il ghiaccio non si scioglie mai del tutto."
+    },
+    {
+      "topic": "continenti",
+      "page": 7,
+      "question": "Che cosa rappresentano i cerchi olimpici?",
+      "answer": "Ogni cerchio corrisponde a un <b>continente popolato</b>.",
+      "explanation": "Ci sono solo i continenti popolati: per questo l'Antartide, dove nessuno vive stabilmente, non ha il suo cerchio."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Quante persone vivono sulla Terra?",
+      "answer": "Circa <b>8 miliardi</b>, distribuite nei tanti Stati dei continenti.",
+      "explanation": "Un miliardo è mille milioni: un numero così grande che è difficile da immaginare. Se contassi una persona al secondo, non ti basterebbe tutta la vita."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Chi sono i demografi? Che cosa pensano del numero degli abitanti della Terra?",
+      "answer": "Gli <b>studiosi e le studiose</b> dei <b>cambiamenti delle popolazioni</b>. Pensano che il numero degli abitanti <b>crescerà</b>.",
+      "explanation": "Il demografo è un po' come chi fa l'appello in classe, ma per il mondo intero: conta le persone e osserva come cambia il loro numero."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Le persone sono distribuite in modo uniforme sulla Terra?",
+      "answer": "<b>No</b>: in alcuni continenti vivono moltissime persone, in altri pochissime.",
+      "explanation": "Uniforme vuol dire uguale dappertutto. Le persone sono come la marmellata spalmata male su una fetta di pane: in alcuni punti ce n'è tanta, in altri quasi niente."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Qual è il continente più popolato? Quanta gente ci vive?",
+      "answer": "L'<b>Asia</b>, dove vive <b>più della metà</b> della popolazione mondiale.",
+      "explanation": "Vuol dire che se metti in fila tutte le persone del mondo, più di una su due viene dall'Asia."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Qual è il continente meno popolato? Perché?",
+      "answer": "L'<b>Antartide</b>: non ha una <b>popolazione stabile</b>, ma solo <b>basi temporanee</b> per la <b>ricerca scientifica</b>.",
+      "explanation": "Lì ci va solo chi fa ricerca, per un certo periodo, e poi torna a casa. Con tutto quel ghiaccio nessuno ci vive per sempre."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Quante lingue si parlano sulla Terra? Quali sono le più usate?",
+      "answer": "Circa <b>7000</b>. Le più usate sono <b>cinese mandarino</b>, <b>spagnolo</b>, <b>inglese</b>, <b>hindi</b> e <b>arabo</b>.",
+      "explanation": "Settemila lingue vuol dire che le persone del mondo si parlano in moltissimi modi diversi. Le cinque più usate sono quelle parlate dal numero più grande di persone."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Qual è la religione più praticata al mondo? Dove soprattutto?",
+      "answer": "Il <b>Cristianesimo</b>, con <b>2 miliardi e mezzo</b> di fedeli, soprattutto in <b>Europa</b>, <b>America</b> e <b>Oceania</b>.",
+      "explanation": "I fedeli sono le persone che credono in una religione e la praticano. Il Cristianesimo è al primo posto per numero di fedeli."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Quanti fedeli ha l'Islam e dove è praticato soprattutto?",
+      "answer": "Circa <b>2 miliardi</b>, in particolare in <b>Africa</b> e in <b>Asia</b>.",
+      "explanation": "L'Islam è la seconda religione del mondo per numero di fedeli, subito dopo il Cristianesimo."
+    },
+    {
+      "topic": "abitanti",
+      "page": 7,
+      "question": "Quali religioni sono praticate soprattutto in Asia?",
+      "answer": "Il <b>Buddhismo</b> e l'<b>Induismo</b>.",
+      "explanation": "Ricorda la coppia B-I, Buddhismo e Induismo: due religioni che trovi soprattutto in Asia."
+    },
+    {
+      "topic": "diritti",
+      "page": 5,
+      "question": "Che cosa si propone l'obiettivo 16 dell'Agenda 2030?",
+      "answer": "Promuovere <b>società pacifiche</b>, <b>inclusive</b> e orientate a uno <b>sviluppo sostenibile</b>, con un accesso alla <b>giustizia uguale per tutti e tutte</b>.",
+      "explanation": "Inclusive vuol dire che non lasciano fuori nessuno. Sostenibile vuol dire che si cresce senza rovinare il mondo a chi verrà dopo di noi."
+    },
+    {
+      "topic": "diritti",
+      "page": 5,
+      "question": "Che cosa vogliono dire giustizia sociale, equità e rispetto dei diritti umani?",
+      "answer": "Che tutti abbiamo gli <b>stessi diritti davanti alla legge</b>, qualunque siano <b>sesso</b>, <b>origine</b>, <b>lingua</b>, <b>opinioni</b> e <b>religione</b>.",
+      "explanation": "È come in una partita giusta: le regole valgono uguali per tutte le squadre, senza favoriti."
+    },
+    {
+      "topic": "diritti",
+      "page": 8,
+      "question": "Quando si celebra la Giornata mondiale dei diritti umani?",
+      "answer": "Il <b>10 dicembre</b> di ogni anno.",
+      "explanation": "Si festeggia proprio nel giorno in cui, tanti anni fa, fu firmata la Dichiarazione universale dei diritti umani."
+    },
+    {
+      "topic": "diritti",
+      "page": 8,
+      "question": "Che cosa successe il 10 dicembre 1948 a Parigi?",
+      "answer": "Gli Stati membri dell'<b>ONU</b> firmarono la <b>Dichiarazione universale dei diritti umani</b>.",
+      "explanation": "Per la prima volta fu scritto nero su bianco che tutte le persone del mondo hanno gli stessi diritti."
+    },
+    {
+      "topic": "diritti",
+      "page": 8,
+      "question": "Come sono i diritti umani secondo la Dichiarazione?",
+      "answer": "<b>Universali</b> e <b>inviolabili</b>.",
+      "explanation": "Universali vuol dire che valgono per tutti, in ogni parte del mondo. Inviolabili vuol dire che nessuno può toglierli o calpestarli."
+    },
+    {
+      "topic": "diritti",
+      "page": 8,
+      "question": "Che cosa dice l'articolo 1 della Dichiarazione universale dei diritti umani?",
+      "answer": "Che tutti gli esseri umani nascono <b>liberi</b> e <b>uguali</b> in <b>dignità</b> e <b>diritti</b>; hanno <b>ragione</b> e <b>coscienza</b> e devono comportarsi tra loro con <b>fratellanza</b>.",
+      "explanation": "Agire con fratellanza vuol dire trattare gli altri come tratteresti un fratello o una sorella: con rispetto, aiuto e affetto."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Chi regola i rapporti fra i Paesi del mondo?",
+      "answer": "Le <b>organizzazioni internazionali</b>.",
+      "explanation": "Internazionale vuol dire tra le nazioni. Sono come un tavolo intorno a cui i Paesi si siedono per mettersi d'accordo."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Quando e perché fu fondata l'ONU?",
+      "answer": "Nel <b>1945</b>, dopo le <b>due guerre mondiali</b>, perché le guerre <b>non si ripetessero più</b>.",
+      "explanation": "Dopo due guerre terribili, alcuni Paesi decisero di creare un luogo dove parlarsi e risolvere i problemi senza combattere."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Che cosa vuol dire ONU? Quanti Paesi ne fanno parte?",
+      "answer": "<b>Organizzazione delle Nazioni Unite</b>. Ne fanno parte <b>193 Paesi</b>, fra cui l'<b>Italia</b>.",
+      "explanation": "ONU è una sigla: ogni lettera è l'iniziale di una parola, O-rganizzazione N-azioni U-nite."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Quali sono gli obiettivi principali dell'ONU?",
+      "answer": "<ol><li>Mantenere la <b>pace</b> e la <b>sicurezza</b> nel mondo</li><li>Proteggere i <b>diritti umani</b></li><li>Dare <b>aiuti materiali</b> alle popolazioni in difficoltà</li><li>Promuovere lo <b>sviluppo sostenibile</b> e la <b>tolleranza</b></li></ol>",
+      "explanation": "Tolleranza vuol dire rispettare chi la pensa in modo diverso da te. Tutti gli obiettivi dell'ONU servono a far vivere meglio e in pace le persone di tutto il mondo."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Dove ha sede l'ONU?",
+      "answer": "A <b>New York</b>.",
+      "explanation": "New York si trova negli Stati Uniti. Nella stessa città ha sede anche l'UNICEF, l'Istituto dell'ONU per bambini e bambine."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Che cos'è l'Assemblea generale dell'ONU e che cosa fa?",
+      "answer": "È l'<b>organo più importante</b>: riunisce i rappresentanti di <b>tutti gli Stati membri</b> e decide sui <b>problemi di tutto il mondo</b>, come guerre, fame e cambiamenti climatici.",
+      "explanation": "È come l'assemblea di classe, ma per il mondo intero: ogni Stato manda qualcuno a parlare per lui."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Di che cosa si occupa il Consiglio di sicurezza?",
+      "answer": "<b>Garantisce la pace</b> tra gli Stati del mondo.",
+      "explanation": "Il nome ti aiuta: sicurezza vuol dire stare tranquilli, senza guerre. È il compito del Consiglio di sicurezza."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Che cosa fa la Corte internazionale di giustizia?",
+      "answer": "<b>Risolve i contrasti</b> fra gli Stati e controlla che i <b>diritti umani</b> siano rispettati.",
+      "explanation": "Una corte di giustizia è un tribunale. Quando due Stati litigano, invece di combattere possono chiedere a questa corte chi ha ragione."
+    },
+    {
+      "topic": "onu",
+      "page": 8,
+      "question": "Quale istituzione dell'ONU garantisce la pace? E quale risolve i contrasti fra gli Stati?",
+      "answer": "La pace: il <b>Consiglio di sicurezza</b>.<br>I contrasti: la <b>Corte internazionale di giustizia</b>.",
+      "explanation": "Per non confonderli: il Consiglio di sicurezza fa la guardia alla pace, la Corte fa da giudice quando c'è un litigio."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Perché l'ONU ha creato diversi Istituti? Da che cosa proteggono?",
+      "answer": "Per raggiungere i suoi obiettivi: ognuno è <b>specializzato</b> in un aspetto. Proteggono persone e ambiente da <b>guerre</b>, <b>carestie</b>, <b>cambiamenti climatici</b> e altro.",
+      "explanation": "Una carestia è un periodo in cui manca il cibo. Gli Istituti sono come i reparti di un ospedale: ognuno si occupa di un problema diverso."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Di che cosa si occupa l'UNICEF? Dove ha sede?",
+      "answer": "Di <b>bambini e bambine</b> in difficoltà per guerre, carestie, povertà e malattie: li accudisce e migliora le loro condizioni di vita. Ha sede a <b>New York</b>, negli Stati Uniti.",
+      "explanation": "L'UNICEF è l'Istituto dell'ONU dedicato ai più piccoli. Ha sede nella stessa città dell'ONU, New York."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Qual è lo scopo dell'Organizzazione mondiale della Sanità? Dove ha sede?",
+      "answer": "Far raggiungere a tutti i Paesi il <b>livello di salute più alto possibile</b>. Ha sede a <b>Ginevra</b>, in Svizzera.",
+      "explanation": "Sanità vuol dire salute. Il nome stesso ti dice di che cosa si occupa: della salute delle persone in tutto il mondo."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Di che cosa si occupa l'Alto Commissariato delle Nazioni Unite per i Rifugiati (UNHCR)? Dove ha sede?",
+      "answer": "Della <b>protezione</b> e dell'<b>assistenza</b> dei <b>rifugiati</b>. Ha sede a <b>Ginevra</b>, in Svizzera.",
+      "explanation": "Un rifugiato cerca rifugio, cioè un posto sicuro, lontano dal pericolo. Questo Istituto lo aiuta a trovarlo."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Chi sono i rifugiati?",
+      "answer": "Persone <b>costrette a fuggire</b> dal proprio Paese a causa di <b>guerre</b> o <b>persecuzioni</b>.",
+      "explanation": "Una persecuzione è quando qualcuno viene maltrattato o minacciato, per esempio per le sue idee o la sua religione. Chi scappa non lo fa per scelta, ma per mettersi in salvo."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Come promuove la pace l'UNESCO? Dove ha sede?",
+      "answer": "Attraverso l'<b>istruzione</b>, le <b>arti</b>, la <b>scienza</b> e la <b>cultura</b>. Ha sede a <b>Parigi</b>, in Francia.",
+      "explanation": "L'idea è che se le persone studiano e conoscono le culture degli altri, è più facile andare d'accordo. Per ricordare le quattro strade dell'UNESCO pensa alla tua giornata: la scuola (istruzione), il disegno (arti), gli esperimenti (scienza) e i libri (cultura)."
+    },
+    {
+      "topic": "istituti",
+      "page": 9,
+      "question": "Quali Istituti dell'ONU hanno sede a Ginevra?",
+      "answer": "L'<b>Organizzazione mondiale della Sanità</b> e l'<b>Alto Commissariato delle Nazioni Unite per i Rifugiati</b>.",
+      "explanation": "Ginevra è in Svizzera. Ricorda: a Ginevra si curano la salute e i rifugiati, a New York i bambini con l'UNICEF, a Parigi la cultura con l'UNESCO."
+    }
+  ]
+}
