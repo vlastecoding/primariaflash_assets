@@ -1,0 +1,227 @@
+{
+  "id": "respiratorio",
+  "name": "L'apparato respiratorio",
+  "pages": "14–17",
+  "blurb": "Ossigeno e anidride carbonica, gli organi, i movimenti del respiro e lo scambio dei gas.",
+  "color": "cedro",
+  "icon": "<svg viewBox=\"0 0 64 64\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M32 6v22M32 28l-7 7M32 28l7 7\"/><path d=\"M25 18c-9 3-17 15-17 29 0 6 4 9 9 8l8-2c3-1 4-3 4-6V30\"/><path d=\"M39 18c9 3 17 15 17 29 0 6-4 9-9 8l-8-2c-3-1-4-3-4-6V30\"/></svg>",
+  "topics": [
+    { "id": "funzione", "name": "La funzione" },
+    { "id": "organi", "name": "Gli organi" },
+    { "id": "movimenti", "name": "I movimenti del respiro" },
+    { "id": "viaggio", "name": "Il viaggio dell'aria" },
+    { "id": "scambio", "name": "Lo scambio dei gas" }
+  ],
+  "cards": [
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Che cosa vuol dire respirare?",
+      "answer": "Vuol dire <b>introdurre ossigeno</b> nel corpo.",
+      "explanation": "Respirare è una delle funzioni vitali: lo fanno tutti gli esseri viventi. Ogni volta che respiri porti dentro di te l'aria, e con lei l'ossigeno che contiene."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "A che cosa ci serve l'ossigeno?",
+      "answer": "A <b>trasformare il cibo in energia</b>: le sostanze nutritive possono \"bruciare\" solo se c'è l'<b>ossigeno</b>.",
+      "explanation": "È come un falò: la legna brucia solo se c'è aria. Allo stesso modo le sostanze nutritive che ricavi dal cibo diventano energia solo grazie all'ossigeno che respiri."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Che cosa si produce quando le sostanze nutritive \"bruciano\" nel corpo?",
+      "answer": "Si producono <b>gas di scarto</b>. Uno di questi è l'<b>anidride carbonica</b>.",
+      "explanation": "Pensa al fumo che esce da un fuoco: è quello che resta dopo che qualcosa ha bruciato. Nel tuo corpo succede qualcosa di simile, e il \"fumo\" è l'anidride carbonica."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Perché dobbiamo espellere l'anidride carbonica?",
+      "answer": "Perché è un <b>gas tossico</b>, <b>dannoso</b> per l'organismo.",
+      "explanation": "Tossico vuol dire che fa male al corpo. Per questo non può restare dentro di te: ogni volta che butti fuori l'aria, la mandi via."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Quali sono le due funzioni dell'apparato respiratorio?",
+      "answer": "<ol><li><b>Introdurre l'ossigeno</b> e trasferirlo nel <b>sangue</b>.</li><li><b>Espellere l'anidride carbonica</b>.</li></ol>",
+      "explanation": "Per ricordarlo pensa: \"dentro il buono, fuori lo scarto\". Il buono è l'ossigeno, lo scarto è l'anidride carbonica."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Quali sono i due movimenti respiratori e che cosa fanno?",
+      "answer": "Con l'<b>inspirazione</b> entra il gas utile.<br>Con l'<b>espirazione</b> escono i gas tossici o inutili.",
+      "explanation": "Un trucco: IN-spirazione fa entrare l'aria IN te, ES-pirazione la fa ESsere buttata fuori. Prova ad appoggiare una mano sulla pancia e senti i due movimenti."
+    },
+    {
+      "topic": "funzione",
+      "page": 14,
+      "question": "Con quale apparato lavora a stretto contatto l'apparato respiratorio? Perché?",
+      "answer": "Con l'<b>apparato circolatorio</b>: il <b>sangue</b> porta l'ossigeno in tutto il corpo e raccoglie l'anidride carbonica per eliminarla.",
+      "explanation": "I polmoni prendono l'ossigeno, ma da soli non possono portarlo dappertutto. Ci pensa il sangue, come un camion delle consegne: porta l'ossigeno e al ritorno si riprende l'anidride carbonica."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Quali sono gli organi dell'apparato respiratorio?",
+      "answer": "<b>Naso</b>, <b>bocca</b>, <b>faringe</b>, <b>laringe</b>, <b>trachea</b>, <b>bronchi</b>, <b>bronchioli</b>, <b>polmoni</b>.",
+      "explanation": "Sono collegati tra loro e ognuno ha il suo compito. Per ricordarli in ordine, dall'alto in basso: \"Nonna Bice Fa Lasagne Tanto Buone, Bravi Pasticcioni\"."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Qual è l'organo principale dell'apparato respiratorio? Quanti sono?",
+      "answer": "I <b>polmoni</b>, gli organi più grandi dell'apparato. Sono <b>due</b>: il polmone <b>destro</b> e il polmone <b>sinistro</b>.",
+      "explanation": "Tutti gli altri organi servono a portare l'aria fino ai polmoni. È lì che avviene il lavoro più importante della respirazione."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Che forma hanno i polmoni e a che cosa assomigliano?",
+      "answer": "Hanno la forma di un <b>sacco</b> e assomigliano a due grandi <b>spugne</b>.",
+      "explanation": "Una spugna è piena di piccoli buchi che si riempiono d'acqua. I polmoni sono pieni di minuscoli sacchetti che si riempiono d'aria."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Da che cosa sono formati i polmoni?",
+      "answer": "Da più di <b>300 milioni di alveoli</b>: minuscoli sacchetti riuniti come <b>grappoli d'uva</b>.",
+      "explanation": "Immagina tantissimi chicchi d'uva piccolissimi, attaccati ai loro rametti: ogni chicco è un alveolo pieno d'aria. Sono così tanti che non riusciresti mai a contarli."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Che cos'è la pleura?",
+      "answer": "Una <b>doppia membrana</b> che avvolge i polmoni e li aiuta a <b>scorrere</b> dentro la gabbia toracica.",
+      "explanation": "Una membrana è una pellicola sottile. La pleura è come una custodia morbida intorno ai polmoni: li fa scivolare bene nel petto ogni volta che si muovono."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Che cos'è il diaframma e dove si trova?",
+      "answer": "È un <b>muscolo</b> che si trova <b>sotto i polmoni</b> e li muove per farci respirare.",
+      "explanation": "I polmoni da soli non si muovono: è il diaframma a farli lavorare, come il mantice che soffia aria su un fuoco."
+    },
+    {
+      "topic": "organi",
+      "page": 15,
+      "question": "Quale parte dell'apparato respiratorio è un muscolo?",
+      "answer": "Il <b>diaframma</b>.",
+      "explanation": "Tutti gli altri organi fanno passare o ricevono l'aria. Il diaframma invece è il \"motore\": si muove e fa entrare e uscire l'aria dai polmoni."
+    },
+    {
+      "topic": "movimenti",
+      "page": 16,
+      "question": "Che cosa permette i due movimenti della respirazione?",
+      "answer": "Il <b>diaframma</b>, il muscolo posto sotto i polmoni.",
+      "explanation": "Ascolta il tuo respiro: l'aria entra ed esce, entra ed esce. Ogni volta è il diaframma che lavora, senza che tu ci debba pensare."
+    },
+    {
+      "topic": "movimenti",
+      "page": 16,
+      "question": "Che cosa succede durante l'inspirazione?",
+      "answer": "Il diaframma <b>si contrae</b> e <b>si abbassa</b>; i polmoni <b>si allargano</b> e ricevono l'aria.",
+      "explanation": "Quando il diaframma scende, nel petto si fa più spazio: i polmoni si gonfiano come palloncini e l'aria entra."
+    },
+    {
+      "topic": "movimenti",
+      "page": 16,
+      "question": "Che cosa succede durante l'espirazione?",
+      "answer": "Il diaframma <b>si rilassa</b> e <b>si alza</b>; i polmoni <b>espellono</b> l'anidride carbonica e altri gas.",
+      "explanation": "Quando il diaframma risale, schiaccia un po' i polmoni, come quando sgonfi un palloncino: l'aria con i gas di scarto esce."
+    },
+    {
+      "topic": "movimenti",
+      "page": 16,
+      "question": "Il diaframma è contratto o rilassato quando inspiri? E quando espiri?",
+      "answer": "<b>Contratto</b> quando inspiri, <b>rilassato</b> quando espiri.",
+      "explanation": "Un trucco: quando il diaframma lavora (si contrae) l'aria entra; quando riposa (si rilassa) l'aria esce."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "Da dove entra l'aria quando inspiriamo?",
+      "answer": "Dal <b>naso</b> o dalla <b>bocca</b>.",
+      "explanation": "Sono le due porte d'ingresso dell'apparato respiratorio. Da lì l'aria comincia il suo viaggio verso i polmoni."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "Qual è il viaggio dell'aria dal naso agli alveoli?",
+      "answer": "<ol><li><b>Naso</b> o <b>bocca</b></li><li><b>Faringe</b> e <b>laringe</b></li><li><b>Trachea</b></li><li><b>Bronchi</b></li><li><b>Bronchioli</b></li><li><b>Alveoli polmonari</b></li></ol>",
+      "explanation": "È come scendere da un grande tubo a tubi sempre più piccoli, fino ad arrivare ai minuscoli sacchetti degli alveoli. Lì il viaggio dell'aria che entra finisce."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "In che cosa si divide la trachea?",
+      "answer": "In due <b>bronchi</b>, che vanno verso i due <b>polmoni</b>.",
+      "explanation": "La trachea è come una strada che a un incrocio si divide in due: un bronco va nel polmone destro, l'altro nel sinistro."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "Che cosa sono i bronchioli?",
+      "answer": "I <b>rami sempre più piccoli</b> in cui si dividono i bronchi.",
+      "explanation": "Immagina un albero a testa in giù: la trachea è il tronco, i bronchi sono i rami grossi, i bronchioli sono i rametti sottili."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "Dove finiscono i bronchioli?",
+      "answer": "Negli <b>alveoli polmonari</b>. L'insieme degli alveoli forma i <b>polmoni</b>.",
+      "explanation": "Se i bronchioli sono i rametti dell'albero, gli alveoli sono i chicchi d'uva appesi in fondo. Tutti insieme formano i polmoni."
+    },
+    {
+      "topic": "viaggio",
+      "page": 16,
+      "question": "Che cosa avvolge ogni alveolo polmonare?",
+      "answer": "Una fitta rete di <b>capillari</b>, in cui scorre il <b>sangue</b>.",
+      "explanation": "Hai già incontrato i capillari nell'apparato digerente, intorno ai villi intestinali. Qui fanno un lavoro simile: stanno attaccati agli alveoli per raccogliere quello che serve al corpo."
+    },
+    {
+      "topic": "scambio",
+      "page": 17,
+      "question": "Dove avviene lo scambio dei gas?",
+      "answer": "Negli <b>alveoli polmonari</b>.",
+      "explanation": "Scambio vuol dire che qualcosa entra e qualcos'altro esce, come quando scambi una figurina con un amico. Negli alveoli il sangue prende l'ossigeno e lascia l'anidride carbonica."
+    },
+    {
+      "topic": "scambio",
+      "page": 16,
+      "question": "Come fa l'ossigeno a entrare nel sangue?",
+      "answer": "Passa attraverso le <b>sottili pareti dei capillari</b> che avvolgono gli alveoli.",
+      "explanation": "Le pareti dei capillari sono così sottili che l'ossigeno riesce ad attraversarle. Così passa dall'aria degli alveoli al sangue."
+    },
+    {
+      "topic": "scambio",
+      "page": 16,
+      "question": "Che percorso fa l'anidride carbonica per uscire dal corpo?",
+      "answer": "Il <b>sangue</b> la rilascia negli <b>alveoli</b>, e da lì viene espulsa con l'<b>espirazione</b>.",
+      "explanation": "È il percorso al contrario dell'ossigeno: dal sangue passa negli alveoli e poi esce con l'aria che butti fuori."
+    },
+    {
+      "topic": "scambio",
+      "page": 16,
+      "question": "L'aria contiene solo ossigeno? Che fine fanno gli altri gas?",
+      "answer": "No, ci sono <b>altri gas</b>. Questi <b>non entrano nel sangue</b> e vengono espulsi con l'<b>espirazione</b>.",
+      "explanation": "Il corpo prende dall'aria solo quello che gli serve, cioè l'ossigeno. Tutto il resto entra nei polmoni e poi esce di nuovo."
+    },
+    {
+      "topic": "scambio",
+      "page": 17,
+      "question": "Che cosa hanno in comune gli alveoli polmonari e i villi intestinali?",
+      "answer": "Sono avvolti dai <b>capillari</b> e fanno passare qualcosa nel <b>sangue</b>: gli alveoli l'<b>ossigeno</b>, i villi le <b>sostanze nutritive</b>.",
+      "explanation": "Il sangue riceve due cose importanti: il cibo trasformato dall'apparato digerente e l'ossigeno preso dall'apparato respiratorio. Poi le porta a tutte le cellule del corpo."
+    },
+    {
+      "topic": "scambio",
+      "page": 17,
+      "question": "Ripassa l'apparato respiratorio: funzione, organi principali e respirazione.",
+      "answer": "<b>Funzione</b>: introdurre ossigeno ed espellere anidride carbonica.<br><b>Organi principali</b>: gola, trachea, bronchi, bronchioli, alveoli polmonari, polmoni.<br><b>Respirazione</b>: l'aria arriva fino ai polmoni e negli alveoli avviene lo scambio dei gas.",
+      "explanation": "Questo è il riassunto di tutto l'argomento. Se sai spiegare questi tre punti con parole tue, sei pronto per l'interrogazione."
+    }
+  ]
+}
