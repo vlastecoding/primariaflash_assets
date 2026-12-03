@@ -29,6 +29,7 @@
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "funzione",
       "page": 10,
       "question": "A che cosa serve l'apparato digerente?",
@@ -36,6 +37,7 @@
       "explanation": "Il cibo che mangi, così com'è, il corpo non lo può usare. L'apparato digerente lo smonta in pezzettini piccolissimi, le sostanze nutritive, che il corpo invece può usare."
     },
     {
+      "id": "002",
       "topic": "funzione",
       "page": 10,
       "question": "Il cibo serve per due scopi importanti. Quali?",
@@ -43,6 +45,7 @@
       "explanation": "Il cibo è come i mattoni e la benzina insieme: i mattoni servono a costruire nuove cellule, la benzina a far funzionare il corpo. Senza cibo non potresti né crescere né muoverti."
     },
     {
+      "id": "003",
       "topic": "funzione",
       "page": 10,
       "question": "Dove vanno a finire le sostanze nutritive ricavate dal cibo?",
@@ -50,6 +53,7 @@
       "explanation": "Il sangue fa da corriere: consegna le sostanze nutritive a ogni parte del corpo, dalla testa ai piedi. Così tutte le cellule ricevono quello che serve loro."
     },
     {
+      "id": "004",
       "topic": "organi",
       "page": 10,
       "question": "Quali organi attraversa il cibo, in ordine?",
@@ -57,6 +61,7 @@
       "explanation": "Questi organi sono collegati uno dopo l'altro, come le tappe di una strada. Per ricordare l'ordine B-F-E-S-I prova con la frase: \"Bruno Fa Esercizi Sempre Insieme\"."
     },
     {
+      "id": "005",
       "topic": "organi",
       "page": 10,
       "question": "Quali sono le due parti dell'intestino?",
@@ -64,6 +69,7 @@
       "explanation": "Il cibo passa prima nel tenue e poi nel crasso. Tenue vuol dire sottile e crasso vuol dire grosso: il tenue è più stretto, il crasso più largo."
     },
     {
+      "id": "006",
       "topic": "organi",
       "page": 10,
       "question": "Quali organi producono sostanze che finiscono nell'intestino?",
@@ -71,6 +77,7 @@
       "explanation": "Il cibo non passa dentro il fegato e il pancreas, ma questi organi aiutano lo stesso: mandano nell'intestino delle sostanze che finiscono di trasformare il cibo."
     },
     {
+      "id": "007",
       "topic": "organi",
       "page": 10,
       "question": "In quale organo le sostanze nutritive passano nel sangue?",
@@ -78,6 +85,7 @@
       "explanation": "L'intestino è l'ultima tappa del viaggio del cibo. È lì che le sostanze utili lasciano la \"strada\" del cibo ed entrano nel sangue."
     },
     {
+      "id": "008",
       "topic": "organi",
       "page": 10,
       "question": "Come vengono eliminate le sostanze di scarto?",
@@ -85,6 +93,7 @@
       "explanation": "Non tutto quello che mangi serve al corpo. Quello che non serve viene buttato fuori, come la spazzatura che si porta fuori di casa."
     },
     {
+      "id": "009",
       "topic": "denti",
       "page": 11,
       "question": "Dove avviene la prima fase della digestione?",
@@ -92,6 +101,7 @@
       "explanation": "La digestione non comincia nello stomaco, ma appena metti il cibo in bocca. Per questo è importante masticare bene: aiuti tutto il resto del viaggio."
     },
     {
+      "id": "010",
       "topic": "denti",
       "page": 11,
       "question": "A che cosa servono i denti?",
@@ -99,6 +109,7 @@
       "explanation": "Pensa a un pezzo di pane intero e allo stesso pane sbriciolato: le briciole si sciolgono molto più in fretta. I denti preparano il lavoro per lo stomaco."
     },
     {
+      "id": "011",
       "topic": "denti",
       "page": 11,
       "question": "Come si chiama la prima dentatura e quanti denti ha?",
@@ -106,6 +117,7 @@
       "explanation": "Tutti nascono senza denti: quelli da latte spuntano nei primi anni di vita. Sono i denti dei bambini piccoli."
     },
     {
+      "id": "012",
       "topic": "denti",
       "page": 11,
       "question": "Quando cominciano a cadere i denti da latte?",
@@ -113,6 +125,7 @@
       "explanation": "Quando un dente da latte cade, al suo posto ne cresce uno nuovo, più grande e più forte. Forse è successo anche a te!"
     },
     {
+      "id": "013",
       "topic": "denti",
       "page": 11,
       "question": "Da quanti e quali denti è formata la dentatura permanente?",
@@ -120,6 +133,7 @@
       "explanation": "Si chiama permanente perché questi denti restano per tutta la vita: se ne perdi uno, non ricresce. Ecco perché vanno lavati bene ogni giorno."
     },
     {
+      "id": "014",
       "topic": "denti",
       "page": 11,
       "question": "Che forma hanno gli incisivi e a che cosa servono?",
@@ -127,6 +141,7 @@
       "explanation": "Lo scalpello è un attrezzo con la punta piatta e tagliente. Gli incisivi sono i denti davanti, quelli che usi per primi quando dai un morso."
     },
     {
+      "id": "015",
       "topic": "denti",
       "page": 11,
       "question": "Che forma hanno i canini e a che cosa servono?",
@@ -134,6 +149,7 @@
       "explanation": "I canini sono i denti a punta, ai lati degli incisivi. Si chiamano così perché sono molto grandi nei cani, che li usano per strappare la carne."
     },
     {
+      "id": "016",
       "topic": "denti",
       "page": 11,
       "question": "Che forma hanno premolari e molari e a che cosa servono?",
@@ -141,6 +157,7 @@
       "explanation": "Sono i denti in fondo alla bocca e funzionano come le macine di un mulino: schiacciano il cibo fino a ridurlo in una pappa."
     },
     {
+      "id": "017",
       "topic": "denti",
       "page": 11,
       "question": "Con quali denti dai il primo morso a una mela?",
@@ -148,6 +165,7 @@
       "explanation": "Gli incisivi sono davanti e tagliano come uno scalpello. Poi il pezzo di mela passa a premolari e molari, che lo macinano."
     },
     {
+      "id": "018",
       "topic": "digestione",
       "page": 12,
       "question": "Che cosa succede al cibo in bocca?",
@@ -155,6 +173,7 @@
       "explanation": "In bocca lavora una squadra: i denti tagliano, la saliva bagna e la lingua mescola. Alla fine il cibo è una pallina morbida, facile da mandare giù."
     },
     {
+      "id": "019",
       "topic": "digestione",
       "page": 12,
       "question": "Che cos'è il bolo?",
@@ -162,6 +181,7 @@
       "explanation": "Bolo è il nome che prende il cibo quando esce dalla bocca. Nel suo viaggio il cibo cambia nome più volte, perché cambia aspetto."
     },
     {
+      "id": "020",
       "topic": "digestione",
       "page": 12,
       "question": "Che cos'è l'epiglottide e a che cosa serve?",
@@ -169,6 +189,7 @@
       "explanation": "Dalla gola partono due strade: una per il cibo e una per l'aria. L'epiglottide è come un coperchio che, quando inghiotti, chiude la strada dell'aria. Se qualcosa \"va di traverso\", ti viene da tossire per liberarla."
     },
     {
+      "id": "021",
       "topic": "digestione",
       "page": 12,
       "question": "Che strada fa il bolo dopo la bocca?",
@@ -176,6 +197,7 @@
       "explanation": "L'esofago è un tubo che collega la gola allo stomaco. Il bolo scende lungo questo tubo fino allo stomaco."
     },
     {
+      "id": "022",
       "topic": "digestione",
       "page": 12,
       "question": "Che cosa succede al cibo nello stomaco?",
@@ -183,6 +205,7 @@
       "explanation": "Gastrico vuol dire \"dello stomaco\". Lo stomaco rimescola il cibo con i suoi succhi, un po' come una lavatrice che gira, finché diventa una pappa."
     },
     {
+      "id": "023",
       "topic": "digestione",
       "page": 12,
       "question": "Quali sostanze arrivano nell'intestino per completare la digestione? Chi le produce?",
@@ -190,6 +213,7 @@
       "explanation": "Pancreatico vuol dire \"del pancreas\". Queste due sostanze finiscono di smontare il cibo, così diventa abbastanza piccolo da passare nel sangue."
     },
     {
+      "id": "024",
       "topic": "digestione",
       "page": 12,
       "question": "Che cos'è il chilo?",
@@ -197,6 +221,7 @@
       "explanation": "Assimilabile vuol dire che il corpo lo può assorbire e usare. Il chilo si forma nell'intestino, dopo che bile e succo pancreatico hanno fatto il loro lavoro."
     },
     {
+      "id": "025",
       "topic": "digestione",
       "page": 12,
       "question": "Bolo, chimo, chilo: dove si forma ciascuno?",
@@ -204,6 +229,7 @@
       "explanation": "Un trucco: chiMo ha la M come stoMaco, chiLo ha la L come Liquido, perché il chilo è quasi liquido. E il bolo viene per primo, come la B viene prima della C."
     },
     {
+      "id": "026",
       "topic": "digestione",
       "page": 12,
       "question": "Che cosa sono i villi intestinali e a che cosa servono?",
@@ -211,6 +237,7 @@
       "explanation": "Immagina la parete dell'intestino coperta di tantissime piccole dita, come la spugna di un asciugamano. Sono i villi: la loro superficie è enorme e così assorbono moltissime sostanze nutritive."
     },
     {
+      "id": "027",
       "topic": "digestione",
       "page": 12,
       "question": "Che cosa sono i capillari?",
@@ -218,6 +245,7 @@
       "explanation": "Capillare viene da \"capello\": sono vasi sottilissimi, come dei capelli. Arrivano dappertutto nel corpo, anche dentro i villi intestinali."
     },
     {
+      "id": "028",
       "topic": "digestione",
       "page": 12,
       "question": "Che cosa succede nell'intestino crasso?",
@@ -225,6 +253,7 @@
       "explanation": "Nell'intestino tenue il corpo ha già preso le sostanze nutritive. Nel crasso recupera anche l'acqua e i sali minerali, per non sprecare niente."
     },
     {
+      "id": "029",
       "topic": "digestione",
       "page": 12,
       "question": "Che fine fa ciò che il corpo non usa?",
@@ -232,6 +261,7 @@
       "explanation": "L'ano è l'ultima parte dell'apparato digerente, la porta d'uscita. Lì finisce il lungo viaggio del cibo, cominciato in bocca."
     },
     {
+      "id": "030",
       "topic": "nutrienti",
       "page": 13,
       "question": "Perché è importante mangiare cibi diversi?",
@@ -239,6 +269,7 @@
       "explanation": "Nessun cibo da solo ti dà tutto quello che serve. È come una squadra di calcio: servono il portiere, i difensori e gli attaccanti, non undici portieri."
     },
     {
+      "id": "031",
       "topic": "nutrienti",
       "page": 13,
       "question": "Quali sono i tre gruppi di sostanze nutritive e che funzione hanno?",
@@ -246,6 +277,7 @@
       "explanation": "Energia, protezione e costruzione: sono le tre cose di cui il corpo ha bisogno. Prova a ricordarle con le iniziali E-P-C."
     },
     {
+      "id": "032",
       "topic": "nutrienti",
       "page": 13,
       "question": "Che cosa sono i carboidrati e in quali cibi si trovano?",
@@ -253,6 +285,7 @@
       "explanation": "I cereali sono piante come il grano, il riso e il mais. Con la farina di grano si fanno pasta e pane, per questo sono ricchi di carboidrati."
     },
     {
+      "id": "033",
       "topic": "nutrienti",
       "page": 13,
       "question": "Che funzione hanno carboidrati e grassi? Fai un esempio di grassi.",
@@ -260,6 +293,7 @@
       "explanation": "Energetica vuol dire che danno energia, come la benzina per un'auto. Servono soprattutto a chi fa una vita molto attiva, per esempio chi fa tanto sport."
     },
     {
+      "id": "034",
       "topic": "nutrienti",
       "page": 13,
       "question": "Quali sostanze contengono frutta e verdura? Che funzione hanno?",
@@ -267,6 +301,7 @@
       "explanation": "Protettiva vuol dire che aiutano il corpo a regolare molte sue funzioni e lo difendono dalle malattie. Sono come le guardie del corpo."
     },
     {
+      "id": "035",
       "topic": "nutrienti",
       "page": 13,
       "question": "Quali cibi sono ricchi di proteine?",
@@ -274,6 +309,7 @@
       "explanation": "I legumi sono i semi di alcune piante, come fagioli, ceci, lenticchie e piselli. Anche chi non mangia carne può trovare proteine nei legumi."
     },
     {
+      "id": "036",
       "topic": "nutrienti",
       "page": 13,
       "question": "Che funzione hanno le proteine?",

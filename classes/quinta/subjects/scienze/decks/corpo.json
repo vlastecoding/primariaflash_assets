@@ -21,6 +21,7 @@
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "apparati",
       "page": 6,
       "question": "Che cosa fanno tutti gli esseri viventi, compreso l'essere umano?",
@@ -28,6 +29,7 @@
       "explanation": "Queste sono le funzioni vitali: le cose che fa ogni essere vivente. Pensa a un cane: anche lui nasce, cresce, si muove e respira, proprio come te."
     },
     {
+      "id": "002",
       "topic": "apparati",
       "page": 6,
       "question": "Che cos'è un organo? Fai un esempio.",
@@ -35,6 +37,7 @@
       "explanation": "Ogni organo ha il suo lavoro, come i giocatori di una squadra: il cuore pompa il sangue, i polmoni ti fanno respirare."
     },
     {
+      "id": "003",
       "topic": "apparati",
       "page": 6,
       "question": "Che cos'è un apparato (o sistema)?",
@@ -42,6 +45,7 @@
       "explanation": "Un organo da solo non basta. Per mangiare, per esempio, servono bocca, stomaco, intestino e altri ancora: tutti insieme formano l'apparato digerente."
     },
     {
+      "id": "004",
       "topic": "apparati",
       "page": 6,
       "question": "Gli apparati lavorano ognuno per conto suo?",
@@ -49,6 +53,7 @@
       "explanation": "È come un'orchestra: ogni strumento suona la sua parte, ma la musica viene fuori solo se suonano tutti insieme e d'accordo."
     },
     {
+      "id": "005",
       "topic": "apparati",
       "page": 6,
       "question": "Quali sono i principali apparati e sistemi del corpo?",
@@ -56,6 +61,7 @@
       "explanation": "Sono 8 in tutto. Trucco: dividili in due gruppi, 5 apparati e 3 sistemi. I sistemi sono quelli che “tengono su e fanno muovere”: ossa, muscoli e nervi."
     },
     {
+      "id": "006",
       "topic": "apparati",
       "page": 6,
       "question": "A che cosa serve l'apparato digerente?",
@@ -63,6 +69,7 @@
       "explanation": "Il cibo che mangi viene “smontato” in pezzetti piccolissimi. Da lì il corpo ricava l'energia per giocare, correre e anche per pensare!"
     },
     {
+      "id": "007",
       "topic": "apparati",
       "page": 6,
       "question": "A che cosa serve l'apparato cardio-circolatorio?",
@@ -70,6 +77,7 @@
       "explanation": "Il cuore spinge il sangue in tutto il corpo, come un camion delle consegne: porta ossigeno e cibo alle cellule e al ritorno si riprende i rifiuti."
     },
     {
+      "id": "008",
       "topic": "apparati",
       "page": 6,
       "question": "A che cosa serve l'apparato respiratorio?",
@@ -77,6 +85,7 @@
       "explanation": "Quando inspiri entra l'ossigeno, che serve al corpo per vivere. Quando espiri butti fuori l'anidride carbonica, un gas di scarto."
     },
     {
+      "id": "009",
       "topic": "apparati",
       "page": 6,
       "question": "A che cosa serve l'apparato escretore?",
@@ -84,6 +93,7 @@
       "explanation": "Anche il corpo produce cose che non servono più. L'apparato escretore le butta fuori, come i netturbini che tengono pulita la città."
     },
     {
+      "id": "010",
       "topic": "apparati",
       "page": 7,
       "question": "A che cosa serve il sistema muscolare?",
@@ -91,6 +101,7 @@
       "explanation": "I muscoli non servono solo per correre e saltare: anche il cuore è un muscolo, e lavora sempre, perfino quando dormi!"
     },
     {
+      "id": "011",
       "topic": "apparati",
       "page": 7,
       "question": "A che cosa serve il sistema scheletrico?",
@@ -98,6 +109,7 @@
       "explanation": "Senza ossa saremmo molli come una medusa! Lo scheletro ci tiene dritti e fa da scudo agli organi delicati: per esempio il cranio protegge il cervello."
     },
     {
+      "id": "012",
       "topic": "apparati",
       "page": 7,
       "question": "A che cosa serve l'apparato riproduttore?",
@@ -105,6 +117,7 @@
       "explanation": "È grazie a questo apparato che nascono i bambini. Così la vita continua, di generazione in generazione."
     },
     {
+      "id": "013",
       "topic": "apparati",
       "page": 7,
       "question": "A che cosa serve il sistema nervoso?",
@@ -112,6 +125,7 @@
       "explanation": "Il cervello è il capo: riceve i messaggi dai sensi (vista, udito, tatto…) e decide che cosa fare. È lui che fa lavorare insieme tutti gli altri apparati."
     },
     {
+      "id": "014",
       "topic": "apparati",
       "page": 7,
       "question": "Quale sistema coordina e controlla il funzionamento di tutto il corpo?",
@@ -119,6 +133,7 @@
       "explanation": "Il sistema nervoso è come il direttore d'orchestra: dà il tempo a tutti gli altri."
     },
     {
+      "id": "015",
       "topic": "apparati",
       "page": 7,
       "question": "Quale apparato trasporta in tutto il corpo ossigeno e sostanze nutritive?",
@@ -126,6 +141,7 @@
       "explanation": "“Cardio” vuol dire cuore e “circolatorio” vuol dire che fa girare: il cuore fa girare il sangue, che trasporta tutto."
     },
     {
+      "id": "016",
       "topic": "apparati",
       "page": 7,
       "question": "Quale apparato ci fornisce energia?",
@@ -133,6 +149,7 @@
       "explanation": "L'energia arriva dal cibo. È l'apparato digerente che trasforma quello che mangi in energia per il corpo."
     },
     {
+      "id": "017",
       "topic": "organi",
       "page": 8,
       "question": "Da che cosa sono formati apparati e sistemi? E gli organi?",
@@ -140,6 +157,7 @@
       "explanation": "Funziona come le scatole una dentro l'altra: cellule → tessuti → organi → apparati."
     },
     {
+      "id": "018",
       "topic": "organi",
       "page": 8,
       "question": "Quali organi servono per respirare? E per digerire?",
@@ -147,6 +165,7 @@
       "explanation": "Per respirare non bastano i polmoni: l'aria entra dal naso e scende nella trachea, un tubo che la porta fino ai polmoni."
     },
     {
+      "id": "019",
       "topic": "organi",
       "page": 8,
       "question": "Che lavoro fanno il cuore, lo stomaco e i polmoni?",
@@ -154,6 +173,7 @@
       "explanation": "Ogni organo fa parte di un apparato ma ha anche un compito tutto suo. Prova a mettere una mano sul petto: senti il cuore che pompa?"
     },
     {
+      "id": "020",
       "topic": "organi",
       "page": 8,
       "question": "Che differenza c'è tra un sistema e un apparato?",
@@ -161,6 +181,7 @@
       "explanation": "Spesso le due parole si usano come se fossero uguali. Ma nel sistema muscolare, per esempio, c'è un solo tipo di tessuto, quello dei muscoli. Nell'apparato digerente invece gli organi sono fatti di tessuti diversi."
     },
     {
+      "id": "021",
       "topic": "organi",
       "page": 8,
       "question": "Che cos'è un tessuto?",
@@ -168,6 +189,7 @@
       "explanation": "Pensa a un muro di mattoni: ogni mattone è una cellula, e il muro intero è il tessuto."
     },
     {
+      "id": "022",
       "topic": "organi",
       "page": 8,
       "question": "Quali sono i 4 principali tessuti del corpo umano?",
@@ -175,6 +197,7 @@
       "explanation": "Trucco per ricordarli: N-E-M-C, “Nonna Emma Mangia Ciliegie”: Nervoso, Epiteliale, Muscolare, Connettivo."
     },
     {
+      "id": "023",
       "topic": "organi",
       "page": 8,
       "question": "Quali sono le parti di una cellula?",
@@ -182,6 +205,7 @@
       "explanation": "La membrana è la “pelle” che chiude la cellula. Il citoplasma è il liquido dentro. Il nucleo è il centro di comando. Gli organuli sono piccoli “attrezzi” che lavorano dentro la cellula."
     },
     {
+      "id": "024",
       "topic": "cellule",
       "page": 9,
       "question": "Come sono le cellule epiteliali? Che cosa fa il tessuto epiteliale?",
@@ -189,6 +213,7 @@
       "explanation": "La pelle è fatta di tessuto epiteliale: le cellule stanno strette strette, come le piastrelle di un pavimento, per proteggerci."
     },
     {
+      "id": "025",
       "topic": "cellule",
       "page": 9,
       "question": "Come sono le cellule nervose? Che cosa forma il tessuto nervoso?",
@@ -196,6 +221,7 @@
       "explanation": "Le cellule nervose sembrano stelle con tanti fili. Lungo quei fili i messaggi corrono velocissimi, per esempio dal dito al cervello quando tocchi qualcosa di caldo."
     },
     {
+      "id": "026",
       "topic": "cellule",
       "page": 9,
       "question": "Come sono le cellule muscolari? Dove si trova il tessuto muscolare?",
@@ -203,6 +229,7 @@
       "explanation": "Contrarsi vuol dire accorciarsi e tirare. Quando tante cellule muscolari si accorciano insieme, il muscolo si muove."
     },
     {
+      "id": "027",
       "topic": "cellule",
       "page": 9,
       "question": "Come sono le cellule ossee?",
@@ -210,6 +237,7 @@
       "explanation": "L'osso visto da vicinissimo sembra una spugna! Tutti quei collegamenti lo rendono leggero ma molto resistente."
     },
     {
+      "id": "028",
       "topic": "cellule",
       "page": 9,
       "question": "Che cosa forma il tessuto connettivo?",
@@ -217,6 +245,7 @@
       "explanation": "Connettivo viene da “connettere”, cioè collegare: questo tessuto tiene insieme e sostiene le altre parti del corpo. Sorpresa: anche il sangue è tessuto connettivo!"
     },
     {
+      "id": "029",
       "topic": "cellule",
       "page": 9,
       "question": "Metti in ordine dal più piccolo al più grande: organo, cellula, apparato, tessuto.",

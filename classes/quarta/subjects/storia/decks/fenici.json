@@ -37,6 +37,7 @@
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "dove",
       "page": 102,
       "question": "Quando nasce la civiltà dei Fenici?",
@@ -44,6 +45,7 @@
       "explanation": "Il 2000 a.C. vuol dire duemila anni prima della nascita di Cristo. È tantissimo tempo fa: più di 4000 anni da oggi!"
     },
     {
+      "id": "002",
       "topic": "dove",
       "page": 102,
       "question": "Dove vivevano i Fenici?",
@@ -51,6 +53,7 @@
       "explanation": "Immagina una striscia di terra lunga e stretta: da una parte il mare, dall'altra le montagne. Lì vivevano i Fenici. Oggi in quel posto c'è il Libano."
     },
     {
+      "id": "003",
       "topic": "dove",
       "page": 102,
       "question": "Come erano organizzate le città fenicie?",
@@ -58,6 +61,7 @@
       "explanation": "Una città-stato è una città che si comanda da sola, come un piccolo stato. Ogni città fenicia aveva il suo governo e non dipendeva dalle altre."
     },
     {
+      "id": "004",
       "topic": "dove",
       "page": 102,
       "question": "Quali erano le città-stato principali?",
@@ -65,6 +69,7 @@
       "explanation": "Trucco per ricordarle: B-B-S-T, cioè Biblo, Berito, Sidone, Tiro. Erano tutte sulla costa, con un porto."
     },
     {
+      "id": "005",
       "topic": "dove",
       "page": 102,
       "question": "Che cosa sono le colonie?",
@@ -72,6 +77,7 @@
       "explanation": "I Fenici viaggiavano tanto per mare. In alcuni posti lontani decisero di fermarsi e costruire nuove città: le colonie. Ne parli meglio nell'argomento «Empori e colonie»."
     },
     {
+      "id": "006",
       "topic": "dove",
       "page": 102,
       "question": "In quale periodo i Fenici raggiungono il massimo splendore?",
@@ -79,6 +85,7 @@
       "explanation": "In quei 400 anni i Fenici erano al loro meglio: ricchi, con tante navi e tanti commerci."
     },
     {
+      "id": "007",
       "topic": "dove",
       "page": 102,
       "question": "Chi invade la Fenicia a partire dal 750 a.C.?",
@@ -86,6 +93,7 @@
       "explanation": "Gli Assiri e i Babilonesi erano popoli forti e guerrieri. Conquistarono la Fenicia, ma molte colonie lontane restarono libere."
     },
     {
+      "id": "008",
       "topic": "dove",
       "page": 102,
       "question": "Quando e come finisce la civiltà fenicia?",
@@ -93,6 +101,7 @@
       "explanation": "Cartagine era la colonia più importante. Quando i Romani la conquistarono, la civiltà fenicia finì."
     },
     {
+      "id": "009",
       "topic": "attivita",
       "page": 103,
       "question": "Perché in Fenicia era difficile coltivare?",
@@ -100,6 +109,7 @@
       "explanation": "Per coltivare servono terreni piatti, le pianure. In Fenicia ce n'erano poche, perché le montagne arrivavano quasi fino al mare."
     },
     {
+      "id": "010",
       "topic": "attivita",
       "page": 103,
       "question": "Come riuscivano comunque a coltivare?",
@@ -107,6 +117,7 @@
       "explanation": "Irrigare vuol dire portare l'acqua ai campi. I Fenici costruirono un sistema per far arrivare l'acqua anche nelle valli tra le montagne, così le piante potevano crescere."
     },
     {
+      "id": "011",
       "topic": "attivita",
       "page": 103,
       "question": "Che cosa coltivavano i Fenici?",
@@ -114,6 +125,7 @@
       "explanation": "Trucco: pensa a una tavola apparecchiata. Pane (grano e orzo), vino (viti), olio (ulivi) e datteri come dolce (palme)."
     },
     {
+      "id": "012",
       "topic": "attivita",
       "page": 103,
       "question": "A che cosa serviva il legno di cedro?",
@@ -121,6 +133,7 @@
       "explanation": "Il cedro è un albero alto con un legno forte e profumato, perfetto per costruire case e navi. Ancora oggi è il simbolo del Libano."
     },
     {
+      "id": "013",
       "topic": "attivita",
       "page": 103,
       "question": "Che cosa fabbricavano gli artigiani fenici?",
@@ -128,6 +141,7 @@
       "explanation": "Gli artigiani sono le persone che fanno oggetti a mano. Quelli fenici erano bravissimi, e i loro oggetti piacevano tanto agli altri popoli."
     },
     {
+      "id": "014",
       "topic": "attivita",
       "page": 103,
       "question": "Che cosa caricavano sulle navi i Fenici?",
@@ -135,6 +149,7 @@
       "explanation": "I Fenici vendevano quello che avevano in più: il legno di cedro e gli oggetti fatti dai loro artigiani."
     },
     {
+      "id": "015",
       "topic": "attivita",
       "page": 103,
       "question": "Che cosa ricevevano in cambio?",
@@ -142,6 +157,7 @@
       "explanation": "Le materie prime sono le cose che servono per fabbricare altro, come i metalli. La Fenicia non le aveva, quindi le prendeva dagli altri popoli in cambio delle sue merci."
     },
     {
+      "id": "016",
       "topic": "attivita",
       "page": 103,
       "question": "Per quali altri popoli commerciavano i Fenici?",
@@ -149,6 +165,7 @@
       "explanation": "I Fenici facevano anche da “corrieri” per altri popoli: compravano e vendevano merci per conto degli Egizi e degli Assiri, viaggiando per tutto il Mediterraneo."
     },
     {
+      "id": "017",
       "topic": "attivita",
       "page": 103,
       "question": "Come avvenivano gli scambi? Come cambiarono nel tempo?",
@@ -156,6 +173,7 @@
       "explanation": "Il baratto è uno scambio senza soldi: io ti do il legno, tu mi dai il grano. Poi arrivarono le barre d'oro e d'argento, e alla fine le monete. È la storia di come sono nati i soldi!"
     },
     {
+      "id": "018",
       "topic": "attivita",
       "page": 103,
       "question": "Perché le monete erano meglio delle barre?",
@@ -163,6 +181,7 @@
       "explanation": "Pensa: è più facile portare in tasca qualche moneta o una pesante barra di metallo? Le monete erano piccole, leggere e facili da contare."
     },
     {
+      "id": "019",
       "topic": "attivita",
       "page": 103,
       "question": "Curiosità: che cosa c'è sulla bandiera del Libano?",
@@ -170,6 +189,7 @@
       "explanation": "Sulla bandiera del Libano c'è un cedro verde tra due strisce rosse. In Libano ci sono ancora boschi di cedri, come ai tempi dei Fenici."
     },
     {
+      "id": "020",
       "topic": "invenzioni",
       "page": 104,
       "question": "Qual era il prodotto più pregiato dei Fenici?",
@@ -177,6 +197,7 @@
       "explanation": "La porpora era un colorante, cioè una sostanza per colorare le stoffe. Era la cosa più preziosa che i Fenici vendevano."
     },
     {
+      "id": "021",
       "topic": "invenzioni",
       "page": 104,
       "question": "Che cos'è la porpora e da dove si ricava?",
@@ -184,6 +205,7 @@
       "explanation": "Il murice è un mollusco di mare con una conchiglia piena di punte. Da lui si ricavava un colore rosso che tende al viola."
     },
     {
+      "id": "022",
       "topic": "invenzioni",
       "page": 104,
       "question": "Racconta le 4 fasi per ottenere la porpora.",
@@ -191,6 +213,7 @@
       "explanation": "Prova a raccontare le fasi in ordine, immaginandole: vasche, pentolone sul fuoco, stoffe nel colore, stoffe al sole."
     },
     {
+      "id": "023",
       "topic": "invenzioni",
       "page": 104,
       "question": "Perché i tessuti color porpora costavano tanto?",
@@ -198,6 +221,7 @@
       "explanation": "Per avere poco colore servivano tantissimi molluschi e tanti giorni di lavoro. Quando una cosa è difficile da fare, costa tanto: per questo i vestiti color porpora erano da ricchi."
     },
     {
+      "id": "024",
       "topic": "invenzioni",
       "page": 104,
       "question": "Come si otteneva la pasta di vetro?",
@@ -205,6 +229,7 @@
       "explanation": "Il vetro si fa con la sabbia! Se scaldi una sabbia speciale a una temperatura altissima, diventa morbida come una pasta. Il vetro esisteva già in Egitto e in Mesopotamia: i Fenici lo migliorarono."
     },
     {
+      "id": "025",
       "topic": "invenzioni",
       "page": 104,
       "question": "Quale nuova tecnica inventarono i Fenici per il vetro?",
@@ -212,6 +237,7 @@
       "explanation": "È come fare una bolla col chewing-gum, ma con il vetro caldo! Si soffia in una lunga cannuccia e il vetro si gonfia, poi gli si dà la forma. Si fa così ancora oggi."
     },
     {
+      "id": "026",
       "topic": "invenzioni",
       "page": 104,
       "question": "Che cosa realizzavano con il vetro?",
@@ -219,6 +245,7 @@
       "explanation": "Aggiungendo sostanze speciali riuscivano a colorare il vetro. Molti vasetti fenici erano a righe colorate."
     },
     {
+      "id": "027",
       "topic": "societa",
       "page": 105,
       "question": "Chi governava le città-stato fenicie?",
@@ -226,6 +253,7 @@
       "explanation": "Il re comandava, ma non da solo. C'era un'assemblea, cioè un gruppo che si riuniva per decidere insieme a lui. Ne facevano parte i mercanti più ricchi."
     },
     {
+      "id": "028",
       "topic": "societa",
       "page": 105,
       "question": "Il re fenicio aveva potere assoluto?",
@@ -233,6 +261,7 @@
       "explanation": "Potere assoluto vuol dire poter decidere tutto da solo. Il re fenicio non poteva: doveva ascoltare l'assemblea. Attenzione: per i Cretesi è il contrario!"
     },
     {
+      "id": "029",
       "topic": "societa",
       "page": 105,
       "question": "Da chi era formata la maggior parte della popolazione?",
@@ -240,6 +269,7 @@
       "explanation": "Quasi tutti i Fenici lavoravano: chi commerciava, chi andava per mare, chi fabbricava oggetti, chi badava agli animali e chi coltivava. Gli schiavi lavoravano per i nobili e i ricchi."
     },
     {
+      "id": "030",
       "topic": "societa",
       "page": 105,
       "question": "Che cosa potevano fare le donne libere?",
@@ -247,6 +277,7 @@
       "explanation": "Per quei tempi le donne fenicie erano abbastanza libere: potevano lavorare e avere cose loro. Si occupavano anche della casa e della tessitura, cioè del fare le stoffe."
     },
     {
+      "id": "031",
       "topic": "societa",
       "page": 105,
       "question": "Che cosa potevano fare in più le donne nobili?",
@@ -254,6 +285,7 @@
       "explanation": "Le donne nobili erano quelle delle famiglie importanti. Potevano studiare e partecipare alla vita della città. Alcune diventavano sacerdotesse, cioè si occupavano delle cose religiose."
     },
     {
+      "id": "032",
       "topic": "societa",
       "page": 105,
       "question": "Che cosa vuol dire che i Fenici erano politeisti?",
@@ -261,6 +293,7 @@
       "explanation": "“Poli” vuol dire tanti e “teisti” viene da dio. Politeisti vuol dire che credevano in tanti dei, ognuno legato a qualcosa della natura."
     },
     {
+      "id": "033",
       "topic": "societa",
       "page": 105,
       "question": "Chi erano El, Baalat, Baal e Astarte?",
@@ -268,6 +301,7 @@
       "explanation": "Trucco: El è il papà che ha creato tutto, Baalat è sua moglie e pensa all'amore, Baal porta pioggia e vento, Astarte fa crescere le piante."
     },
     {
+      "id": "034",
       "topic": "societa",
       "page": 105,
       "question": "Dove si svolgevano le cerimonie religiose?",
@@ -275,6 +309,7 @@
       "explanation": "I Fenici non pregavano in edifici chiusi ma all'aperto, sulle alture o nei boschi. Questi luoghi sacri si chiamavano tofet, e lì c'era un altare per i doni agli dei."
     },
     {
+      "id": "035",
       "topic": "societa",
       "page": 105,
       "question": "Che cosa sono le necropoli?",
@@ -282,6 +317,7 @@
       "explanation": "Necropoli è una parola greca che vuol dire “città dei morti”. In Sardegna, vicino a Cagliari, c'è una necropoli fenicia con le tombe scavate nella roccia."
     },
     {
+      "id": "036",
       "topic": "societa",
       "page": 105,
       "question": "Perché mettevano cibo e oggetti nelle tombe?",
@@ -289,6 +325,7 @@
       "explanation": "I Fenici credevano che dopo la morte l'anima continuasse a vivere. Allora le lasciavano cibo, vestiti e oggetti, come per prepararla a un viaggio."
     },
     {
+      "id": "037",
       "topic": "colonie",
       "page": 106,
       "question": "Che cos'è un emporio?",
@@ -296,6 +333,7 @@
       "explanation": "Un emporio era come un grande magazzino al porto. Le navi arrivavano, scaricavano, scambiavano merci con la gente del posto e poi ripartivano."
     },
     {
+      "id": "038",
       "topic": "colonie",
       "page": 106,
       "question": "Che differenza c'è tra un emporio e una colonia?",
@@ -303,6 +341,7 @@
       "explanation": "Nell'emporio si andava a lavorare e poi si ripartiva. Nella colonia invece si andava a vivere: c'erano case, strade, templi e mura. Era una città vera e propria."
     },
     {
+      "id": "039",
       "topic": "colonie",
       "page": 106,
       "question": "Che cos'è la madrepatria?",
@@ -310,6 +349,7 @@
       "explanation": "La madrepatria è la terra da cui vieni, come la “mamma” delle colonie. Anche vivendo lontano, i Fenici delle colonie parlavano la stessa lingua e pregavano gli stessi dei."
     },
     {
+      "id": "040",
       "topic": "colonie",
       "page": 106,
       "question": "Da quando i Fenici costruiscono porti lungo il Mediterraneo?",
@@ -317,6 +357,7 @@
       "explanation": "Dal 1100 a.C. i Fenici costruirono porti lungo le coste, per fermarsi, riposarsi e fare rifornimento durante i loro lunghi viaggi."
     },
     {
+      "id": "041",
       "topic": "colonie",
       "page": 106,
       "question": "Nomina alcune colonie fenicie importanti.",
@@ -324,6 +365,7 @@
       "explanation": "Due colonie fenicie sono in Italia: Palermo in Sicilia e Cagliari in Sardegna! Le altre sono Cadice in Spagna e Tangeri in Marocco."
     },
     {
+      "id": "042",
       "topic": "colonie",
       "page": 106,
       "question": "Qual era la colonia più importante? Quando e dove fu fondata?",
@@ -331,6 +373,7 @@
       "explanation": "Cartagine era così forte che fondò a sua volta altre colonie. Si trovava in Africa, in Tunisia, proprio di fronte alla Sicilia."
     },
     {
+      "id": "043",
       "topic": "navi",
       "page": 107,
       "question": "Come navigavano i Fenici all'inizio?",
@@ -338,6 +381,7 @@
       "explanation": "All'inizio non volevano rischiare di perdersi: navigavano solo con la luce del giorno e restando vicino alla costa, così la vedevano sempre."
     },
     {
+      "id": "044",
       "topic": "navi",
       "page": 107,
       "question": "Come impararono a navigare in mare aperto e di notte?",
@@ -345,6 +389,7 @@
       "explanation": "Le maree sono il mare che si alza e si abbassa. Studiando il mare e il cielo, i Fenici impararono a capire dove si trovavano anche lontano dalla costa."
     },
     {
+      "id": "045",
       "topic": "navi",
       "page": 107,
       "question": "Quale stella usavano per orientarsi? Perché?",
@@ -352,6 +397,7 @@
       "explanation": "La Stella Polare sta sempre nello stesso punto del cielo, verso nord. Era come una bussola nel cielo, e i Fenici furono i primi a capirlo."
     },
     {
+      "id": "046",
       "topic": "navi",
       "page": 107,
       "question": "Quali due tipi di nave avevano i Fenici?",
@@ -359,6 +405,7 @@
       "explanation": "Le navi commerciali erano larghe come un camion, per portare tanta roba. Quelle da guerra erano strette come una macchina da corsa, per andare veloci."
     },
     {
+      "id": "047",
       "topic": "navi",
       "page": 107,
       "question": "Come andavano le navi da guerra senza vento?",
@@ -366,6 +413,7 @@
       "explanation": "Senza vento le vele non servono. Allora tanti rematori remavano tutti insieme e la nave andava avanti lo stesso."
     },
     {
+      "id": "048",
       "topic": "navi",
       "page": 107,
       "question": "A che cosa servivano il timone e la vela?",
@@ -373,6 +421,7 @@
       "explanation": "Il timone è dietro (a poppa) e serve per girare. La vela quadrata prende il vento."
     },
     {
+      "id": "049",
       "topic": "navi",
       "page": 107,
       "question": "Che cosa erano il ponte e la stiva?",
@@ -380,6 +429,7 @@
       "explanation": "Il ponte è il “pavimento” della nave, dove camminano i marinai. La stiva è sotto, nella pancia della nave: lì mettevano anfore e sacchi di merci."
     },
     {
+      "id": "050",
       "topic": "navi",
       "page": 107,
       "question": "Com'era fatto il porto di Cartagine?",
@@ -387,6 +437,7 @@
       "explanation": "Il porto rotondo, con un'isoletta in mezzo, era per le navi da guerra. Quello rettangolare era per le navi dei mercanti."
     },
     {
+      "id": "051",
       "topic": "scrittura",
       "page": 108,
       "question": "Quali scritture esistevano già prima dei Fenici?",
@@ -394,6 +445,7 @@
       "explanation": "I geroglifici sono la scrittura degli Egizi, fatta di disegnini. La scrittura cuneiforme era fatta di segni a forma di chiodo. Le hai già studiate!"
     },
     {
+      "id": "052",
       "topic": "scrittura",
       "page": 108,
       "question": "Che problema avevano quelle scritture?",
@@ -401,6 +453,7 @@
       "explanation": "Avevano tantissimi segni diversi. Imparare a scrivere era difficile e lungo, e lo sapevano fare in pochi."
     },
     {
+      "id": "053",
       "topic": "scrittura",
       "page": 108,
       "question": "Perché i Fenici volevano una scrittura più semplice?",
@@ -408,6 +461,7 @@
       "explanation": "I Fenici erano commercianti e dovevano scrivere tante cose: quante merci avevano, chi doveva pagare e quanto. Serviva una scrittura facile e veloce."
     },
     {
+      "id": "054",
       "topic": "scrittura",
       "page": 108,
       "question": "Che cosa inventarono i Fenici?",
@@ -415,6 +469,7 @@
       "explanation": "L'alfabeto fenicio è il “nonno” dell'alfabeto che usi a scuola! Le lettere che scrivi ogni giorno vengono da lì, passando per i Greci e i Romani."
     },
     {
+      "id": "055",
       "topic": "scrittura",
       "page": 108,
       "question": "Da dove viene la parola “fonetico”?",
@@ -422,6 +477,7 @@
       "explanation": "<i>Phonè</i> in greco vuol dire voce, cioè suono. Pensa alla parola telefono: la voce che arriva da lontano!"
     },
     {
+      "id": "056",
       "topic": "scrittura",
       "page": 108,
       "question": "Quanti segni aveva l'alfabeto fenicio? Che cosa indicava ogni segno?",
@@ -429,6 +485,7 @@
       "explanation": "Ogni segno era un suono, come le nostre lettere. Con soli 22 segni si poteva scrivere tutto!"
     },
     {
+      "id": "057",
       "topic": "scrittura",
       "page": 108,
       "question": "Quali lettere aveva? In che direzione si scriveva?",
@@ -436,6 +493,7 @@
       "explanation": "Le consonanti sono lettere come B, D, M. Le vocali (A, E, I, O, U) non c'erano. E si scriveva al contrario rispetto a noi, da destra a sinistra."
     },
     {
+      "id": "058",
       "topic": "scrittura",
       "page": 108,
       "question": "Che cosa cambiarono i Greci nell'alfabeto?",

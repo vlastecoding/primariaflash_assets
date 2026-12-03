@@ -29,6 +29,7 @@
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "dove",
       "page": 118,
       "question": "Quando nasce la civiltà cretese?",
@@ -36,6 +37,7 @@
       "explanation": "Il 2500 a.C. viene prima del 2000 a.C., quando nascono i Fenici. Quindi i Cretesi sono ancora più antichi!"
     },
     {
+      "id": "002",
       "topic": "dove",
       "page": 118,
       "question": "Dove si sviluppa la civiltà cretese?",
@@ -43,6 +45,7 @@
       "explanation": "Creta è un'isola grande e lunga, a sud della Grecia. Oggi fa parte della Grecia. È proprio in mezzo al mare."
     },
     {
+      "id": "003",
       "topic": "dove",
       "page": 118,
       "question": "Perché la posizione di Creta era utile ai Cretesi?",
@@ -50,6 +53,7 @@
       "explanation": "Creta è come una piazza in mezzo al mare: da lì si arriva facilmente in Grecia, in Egitto e in Anatolia. Per questo era perfetta per commerciare."
     },
     {
+      "id": "004",
       "topic": "dove",
       "page": 118,
       "question": "Per quanto tempo i Cretesi ebbero la flotta più potente del mondo antico?",
@@ -57,6 +61,7 @@
       "explanation": "La flotta è l'insieme di tutte le navi di un popolo. Per circa 600 anni nessuno aveva navi forti come quelle dei Cretesi."
     },
     {
+      "id": "005",
       "topic": "dove",
       "page": 118,
       "question": "Che cos'è la talassocrazia?",
@@ -64,6 +69,7 @@
       "explanation": "È una parolona, ma è facile: <i>thàlassa</i> vuol dire mare, <i>kratìa</i> vuol dire potere. Talassocrazia = potere sul mare. I Cretesi comandavano sul mare grazie alle loro navi."
     },
     {
+      "id": "006",
       "topic": "dove",
       "page": 118,
       "question": "I Cretesi erano un popolo pacifico o guerriero?",
@@ -71,6 +77,7 @@
       "explanation": "Pacifico vuol dire che non amavano fare la guerra. Preferivano commerciare e vivere in pace."
     },
     {
+      "id": "007",
       "topic": "dove",
       "page": 118,
       "question": "Che cosa sono le città-palazzo?",
@@ -78,6 +85,7 @@
       "explanation": "Immagina un palazzo così grande da sembrare una città: dentro c'erano stanze, magazzini, laboratori e cortili. Ogni palazzo si comandava da solo, come una piccola città indipendente."
     },
     {
+      "id": "008",
       "topic": "dove",
       "page": 118,
       "question": "Quali erano le città-palazzo principali?",
@@ -85,6 +93,7 @@
       "explanation": "Le città-palazzo erano Cnosso, Mallia e Festo. La più importante era Cnosso: la studierai nell'argomento «Il palazzo di Cnosso»."
     },
     {
+      "id": "009",
       "topic": "dove",
       "page": 118,
       "question": "Come sappiamo che le città cretesi non combattevano tra loro?",
@@ -92,6 +101,7 @@
       "explanation": "Le mura servono per difendersi dai nemici. Se una città non ha mura vuol dire che non aveva paura di essere attaccata: le città cretesi andavano d'accordo tra loro."
     },
     {
+      "id": "010",
       "topic": "dove",
       "page": 118,
       "question": "Che cosa succede attorno al 1700 a.C.?",
@@ -99,6 +109,7 @@
       "explanation": "Un terremoto è quando la terra trema forte. Distrusse i palazzi, ma i Cretesi non si arresero e li ricostruirono."
     },
     {
+      "id": "011",
       "topic": "dove",
       "page": 118,
       "question": "Quando e perché scompare la civiltà cretese?",
@@ -106,6 +117,7 @@
       "explanation": "Un maremoto è un'onda gigante causata da un terremoto o da un vulcano. Il vulcano dell'isola di Thera (oggi Santorini) eruttò, e forse fu questo a far scomparire per sempre la civiltà cretese."
     },
     {
+      "id": "012",
       "topic": "dove",
       "page": 118,
       "question": "Chi conquistò Creta?",
@@ -113,6 +125,7 @@
       "explanation": "Dopo il disastro i Cretesi erano deboli. Così i Micenei, un popolo di guerrieri della Grecia, sbarcarono sull'isola e la conquistarono."
     },
     {
+      "id": "013",
       "topic": "dove",
       "page": 118,
       "question": "Quale animale era sacro per i Cretesi?",
@@ -120,6 +133,7 @@
       "explanation": "Sacro vuol dire speciale e legato agli dei. Il toro lo ritroverai tante volte: nei vasi, negli affreschi e nella religione dei Cretesi."
     },
     {
+      "id": "014",
       "topic": "attivita",
       "page": 119,
       "question": "Creta era montuosa: perché si poteva coltivare e allevare?",
@@ -127,6 +141,7 @@
       "explanation": "Clima mite vuol dire né troppo caldo né troppo freddo. Valli fertili vuol dire con terra buona. Così le piante crescevano bene anche su un'isola piena di montagne."
     },
     {
+      "id": "015",
       "topic": "attivita",
       "page": 119,
       "question": "Che cosa coltivavano e allevavano i Cretesi?",
@@ -134,6 +149,7 @@
       "explanation": "Cereali per il pane, viti per il vino, ulivi per l'olio: le stesse cose che si coltivano ancora oggi in Grecia e in Italia. Sulle colline pascolavano pecore e capre."
     },
     {
+      "id": "016",
       "topic": "attivita",
       "page": 119,
       "question": "A che cosa serviva il legname dei boschi?",
@@ -141,6 +157,7 @@
       "explanation": "Il legname è il legno tagliato dagli alberi. Con quello costruivano attrezzi e barche, e con le barche andavano anche a pescare."
     },
     {
+      "id": "017",
       "topic": "attivita",
       "page": 119,
       "question": "Che cosa producevano gli artigiani cretesi?",
@@ -148,6 +165,7 @@
       "explanation": "L'artigianato era una delle attività più importanti di Creta. Gli artigiani facevano oggetti bellissimi, per esempio gioielli d'oro!"
     },
     {
+      "id": "018",
       "topic": "attivita",
       "page": 119,
       "question": "Come erano decorate le ceramiche cretesi?",
@@ -155,6 +173,7 @@
       "explanation": "Naturalistici vuol dire presi dalla natura: piante, fiori, animali. Geometrici vuol dire forme come spirali e cerchi. Molti vasi cretesi erano pieni di spirali!"
     },
     {
+      "id": "019",
       "topic": "attivita",
       "page": 119,
       "question": "Che cos'è lo stile Kamáres?",
@@ -162,6 +181,7 @@
       "explanation": "Kamáres è il nome del posto dove sono stati trovati alcuni di questi vasi. Da lì viene il nome di questo tipo di decorazione."
     },
     {
+      "id": "020",
       "topic": "attivita",
       "page": 119,
       "question": "Per che cosa erano famosi i Cretesi nel mondo antico?",
@@ -169,6 +189,7 @@
       "explanation": "Mercanti vuol dire che compravano e vendevano. Marinai vuol dire che sapevano andare per mare. I Cretesi erano bravissimi in tutte e due le cose."
     },
     {
+      "id": "021",
       "topic": "attivita",
       "page": 119,
       "question": "Dove arrivavano le navi cretesi?",
@@ -176,6 +197,7 @@
       "explanation": "Le navi partivano da Creta e arrivavano in Grecia, in Anatolia (dove oggi c'è la Turchia) e in Egitto."
     },
     {
+      "id": "022",
       "topic": "attivita",
       "page": 119,
       "question": "Che cosa esportavano (vendevano) i Cretesi?",
@@ -183,6 +205,7 @@
       "explanation": "Esportare vuol dire mandare fuori, cioè vendere ad altri popoli. Trucco: le esportazioni “escono” da Creta."
     },
     {
+      "id": "023",
       "topic": "attivita",
       "page": 119,
       "question": "Che cosa importavano (compravano) i Cretesi?",
@@ -190,6 +213,7 @@
       "explanation": "Importare vuol dire portare dentro, cioè comprare dagli altri. Erano cose che a Creta mancavano, per esempio i metalli."
     },
     {
+      "id": "024",
       "topic": "attivita",
       "page": 119,
       "question": "Com'erano fatte le navi cretesi?",
@@ -197,6 +221,7 @@
       "explanation": "Lunghe e sottili per scivolare veloci sull'acqua. Due timoni per girare e una grande vela per prendere il vento."
     },
     {
+      "id": "025",
       "topic": "attivita",
       "page": 119,
       "question": "In quali mesi navigavano soprattutto? Perché?",
@@ -204,6 +229,7 @@
       "explanation": "In inverno il mare è più agitato e i venti sono pericolosi. Per questo i Cretesi viaggiavano soprattutto dalla primavera all'autunno."
     },
     {
+      "id": "026",
       "topic": "societa",
       "page": 120,
       "question": "Chi c'era a capo di ogni città cretese?",
@@ -211,6 +237,7 @@
       "explanation": "Il re cretese decideva tutto da solo: aveva potere assoluto. Attenzione: è il contrario del re fenicio, che doveva decidere insieme all'assemblea!"
     },
     {
+      "id": "027",
       "topic": "societa",
       "page": 120,
       "question": "Chi aiutava il re? Che cosa facevano?",
@@ -218,6 +245,7 @@
       "explanation": "Il re non poteva fare tutto da solo. I funzionari di corte e i sacerdoti lo aiutavano a giudicare, a organizzare la religione e a controllare i commerci."
     },
     {
+      "id": "028",
       "topic": "societa",
       "page": 120,
       "question": "Da chi era formato il resto della popolazione?",
@@ -225,6 +253,7 @@
       "explanation": "Erano le persone che lavoravano ogni giorno: chi faceva oggetti, chi coltivava, chi badava agli animali, chi pescava e chi andava per mare."
     },
     {
+      "id": "029",
       "topic": "societa",
       "page": 120,
       "question": "Che cosa erano i tributi e a che cosa servivano?",
@@ -232,6 +261,7 @@
       "explanation": "Un tributo è come una tassa: una parte di quello che guadagnavi andava al re. Serviva a mantenere la famiglia reale, i sacerdoti e le navi."
     },
     {
+      "id": "030",
       "topic": "societa",
       "page": 120,
       "question": "Che lavori facevano gli schiavi?",
@@ -239,6 +269,7 @@
       "explanation": "Gli schiavi non erano liberi e facevano i lavori più pesanti: costruire i palazzi con le pietre e remare sulle navi."
     },
     {
+      "id": "031",
       "topic": "societa",
       "page": 120,
       "question": "Come erano considerate le donne cretesi?",
@@ -246,6 +277,7 @@
       "explanation": "Le donne cretesi erano rispettate e abbastanza libere. Negli affreschi portano gioielli, hanno gli occhi truccati e pettinature molto elaborate."
     },
     {
+      "id": "032",
       "topic": "societa",
       "page": 120,
       "question": "Quale scrittura usavano all'inizio i Cretesi?",
@@ -253,6 +285,7 @@
       "explanation": "Come gli Egizi, all'inizio anche i Cretesi scrivevano con i geroglifici, cioè con piccoli disegni."
     },
     {
+      "id": "033",
       "topic": "societa",
       "page": 120,
       "question": "Che cos'è la Lineare A?",
@@ -260,6 +293,7 @@
       "explanation": "Per fare i conti e le liste delle merci serviva una scrittura più semplice. La Lineare A aveva circa 80 segni: molti meno dei geroglifici, ma di più dei 22 dell'alfabeto fenicio."
     },
     {
+      "id": "034",
       "topic": "societa",
       "page": 120,
       "question": "Sappiamo leggere la Lineare A?",
@@ -267,6 +301,7 @@
       "explanation": "Decifrare vuol dire riuscire a leggere e capire. Abbiamo trovato tante tavolette in Lineare A, ma nessuno è ancora riuscito a capire cosa c'è scritto. È un mistero!"
     },
     {
+      "id": "035",
       "topic": "societa",
       "page": 120,
       "question": "Che cos'è il disco di Festo?",
@@ -274,6 +309,7 @@
       "explanation": "Il disco è grande più o meno come un piattino. I simboli sono messi a spirale: forse si legge partendo dal bordo e girando verso il centro. Anche questo è un mistero non ancora risolto."
     },
     {
+      "id": "036",
       "topic": "religione",
       "page": 121,
       "question": "I Cretesi erano monoteisti o politeisti?",
@@ -281,6 +317,7 @@
       "explanation": "Come i Fenici, anche i Cretesi credevano in tanti dei. Adoravano la natura e gli animali."
     },
     {
+      "id": "037",
       "topic": "religione",
       "page": 121,
       "question": "Che cosa rappresentava il toro?",
@@ -288,6 +325,7 @@
       "explanation": "Il toro è un animale fortissimo. Per questo per i Cretesi era il simbolo della forza e di tutta la loro civiltà."
     },
     {
+      "id": "038",
       "topic": "religione",
       "page": 121,
       "question": "Chi era la divinità principale? Qual era il suo simbolo?",
@@ -295,6 +333,7 @@
       "explanation": "La Dea Madre proteggeva tutto quello che vive: la terra, le piante, gli animali. Il suo simbolo erano i serpenti: in una statuetta famosa tiene un serpente in ogni mano."
     },
     {
+      "id": "039",
       "topic": "religione",
       "page": 121,
       "question": "Dove si svolgevano i riti religiosi?",
@@ -302,6 +341,7 @@
       "explanation": "Anche i Cretesi pregavano soprattutto all'aperto: nei cortili dei palazzi, sulle montagne o dentro le grotte."
     },
     {
+      "id": "040",
       "topic": "religione",
       "page": 121,
       "question": "Chi celebrava i riti e organizzava le feste?",
@@ -309,6 +349,7 @@
       "explanation": "I sacerdoti e le sacerdotesse erano le persone che si occupavano degli dei: facevano i riti e preparavano le grandi feste."
     },
     {
+      "id": "041",
       "topic": "religione",
       "page": 121,
       "question": "Che cos'era il Salto del toro (taurocatàpsia)?",
@@ -316,6 +357,7 @@
       "explanation": "In un affresco famoso un ragazzo fa una capriola sopra il toro! Bisognava prendere il toro per le corna e saltargli sulla schiena. Ci voleva tantissimo coraggio."
     },
     {
+      "id": "042",
       "topic": "religione",
       "page": 121,
       "question": "Chi doveva fare il Salto del toro? Perché?",
@@ -323,6 +365,7 @@
       "explanation": "Un rito di passaggio è una prova per dimostrare che sei diventato grande. I ragazzi e le ragazze cretesi facevano il Salto del toro per diventare adulti."
     },
     {
+      "id": "043",
       "topic": "religione",
       "page": 121,
       "question": "Chi è la Signora dei serpenti?",
@@ -330,6 +373,7 @@
       "explanation": "È una statuetta con un serpente in ogni mano, trovata negli scavi di Cnosso. Ti ricorda qualcuno? I serpenti erano il simbolo della Dea Madre."
     },
     {
+      "id": "044",
       "topic": "cnosso",
       "page": 122,
       "question": "Chi scoprì il palazzo di Cnosso? Quando?",
@@ -337,6 +381,7 @@
       "explanation": "Un archeologo è uno scienziato che scava per trovare le cose del passato. Arthur Evans scoprì il palazzo nel 1900, cioè poco più di cento anni fa."
     },
     {
+      "id": "045",
       "topic": "cnosso",
       "page": 122,
       "question": "Perché la civiltà cretese si chiama anche minoica?",
@@ -344,6 +389,7 @@
       "explanation": "Minosse è un re delle leggende. Dal suo nome la civiltà cretese si chiama anche minoica."
     },
     {
+      "id": "046",
       "topic": "cnosso",
       "page": 122,
       "question": "Che cosa conteneva il palazzo di Cnosso?",
@@ -351,6 +397,7 @@
       "explanation": "Più di mille stanze! Se ne visitassi una al giorno, ci metteresti quasi tre anni. Era la casa del re, ma anche un posto pieno di laboratori e magazzini."
     },
     {
+      "id": "047",
       "topic": "cnosso",
       "page": 122,
       "question": "Com'era costruito il palazzo?",
@@ -358,6 +405,7 @@
       "explanation": "Immagina tanti edifici attaccati intorno a un grande cortile, con le terrazze sopra. Per passare da un piano all'altro c'erano scale e porticati."
     },
     {
+      "id": "048",
       "topic": "cnosso",
       "page": 122,
       "question": "Che cosa sono i pithoi?",
@@ -365,6 +413,7 @@
       "explanation": "I pithoi erano vasi enormi di terracotta, grandi quanto un bambino. Ci conservavano olio, vino e cereali."
     },
     {
+      "id": "049",
       "topic": "cnosso",
       "page": 123,
       "question": "Che cos'era la sala del trono?",
@@ -372,6 +421,7 @@
       "explanation": "Il re si sedeva sul trono di pietra e riceveva le persone che venivano a parlargli."
     },
     {
+      "id": "050",
       "topic": "cnosso",
       "page": 123,
       "question": "Che cosa si faceva nel cortile centrale?",
@@ -379,6 +429,7 @@
       "explanation": "Il cortile centrale era il cuore del palazzo: lì si facevano le cerimonie, anche il famoso Salto del toro."
     },
     {
+      "id": "051",
       "topic": "cnosso",
       "page": 123,
       "question": "Com'erano gli appartamenti della regina?",
@@ -386,6 +437,7 @@
       "explanation": "La regina aveva stanze tutte decorate e perfino un bagno con la vasca, una cosa rarissima a quei tempi!"
     },
     {
+      "id": "052",
       "topic": "cnosso",
       "page": 123,
       "question": "Come erano decorate le stanze?",
@@ -393,6 +445,7 @@
       "explanation": "Un affresco è un dipinto fatto direttamente sul muro. A Cnosso ce n'è uno famoso con dei delfini blu!"
     },
     {
+      "id": "053",
       "topic": "cnosso",
       "page": 123,
       "question": "Dove abitava il popolo?",

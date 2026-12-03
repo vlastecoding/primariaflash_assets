@@ -14,6 +14,7 @@
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "mari",
       "page": 74,
       "question": "Da quale mare è bagnata l'Italia?",
@@ -21,6 +22,7 @@
       "explanation": "L'Italia è una penisola: è circondata dal mare su tre lati e attaccata al resto dell'Europa solo a nord, dove ci sono le Alpi. Tutto il mare che la circonda fa parte del grande Mar Mediterraneo."
     },
     {
+      "id": "002",
       "topic": "mari",
       "page": 74,
       "question": "Quali nomi prende il Mar Mediterraneo intorno all'Italia?",
@@ -28,6 +30,7 @@
       "explanation": "È sempre lo stesso mare, ma in ogni zona ha un nome diverso. Per ricordarli in ordine, girando intorno all'Italia da Genova fino a Venezia, usa la frase \"La Tigre Insegue l'Aquila\": Ligure, Tirreno, Ionio, Adriatico."
     },
     {
+      "id": "003",
       "topic": "mari",
       "page": 74,
       "question": "Qual è il mare più esteso tra i mari italiani?",
@@ -35,6 +38,7 @@
       "explanation": "Esteso vuol dire grande, largo: il Tirreno occupa più spazio di tutti gli altri mari italiani. Bagna la costa occidentale della penisola, quella di Toscana, Lazio, Campania e Calabria, e arriva fino a Sicilia e Sardegna."
     },
     {
+      "id": "004",
       "topic": "mari",
       "page": 74,
       "question": "Com'è il Mar Ligure?",
@@ -42,6 +46,7 @@
       "explanation": "Le grandi navi hanno bisogno di acqua profonda per non toccare il fondo. Nel Mar Ligure l'acqua è profonda vicino alla costa, per questo ci sono molti porti, come quello di Genova."
     },
     {
+      "id": "005",
       "topic": "mari",
       "page": 74,
       "question": "Qual è il mare più profondo tra i mari italiani?",
@@ -49,6 +54,7 @@
       "explanation": "Lo Ionio si trova a sud-est, tra la punta dello \"stivale\" e la Grecia. Il suo fondale scende molto in basso: è il mare italiano più profondo."
     },
     {
+      "id": "006",
       "topic": "mari",
       "page": 75,
       "question": "Qual è il mare meno profondo tra i mari italiani?",
@@ -56,6 +62,7 @@
       "explanation": "Se lo Ionio è come una piscina profondissima, l'Adriatico è come una vasca bassa. Ricorda la coppia: Ionio il più profondo, Adriatico il meno profondo."
     },
     {
+      "id": "007",
       "topic": "coste",
       "page": 74,
       "question": "Che cos'è la costa?",
@@ -63,6 +70,7 @@
       "explanation": "Dove finisce la terra e comincia il mare, lì c'è la costa. Può essere una spiaggia di sabbia, una scogliera alta o una laguna."
     },
     {
+      "id": "008",
       "topic": "coste",
       "page": 74,
       "question": "Quanti chilometri di coste ha l'Italia?",
@@ -70,6 +78,7 @@
       "explanation": "Sono tantissimi! Se camminassi lungo tutte le coste italiane facendo 20 chilometri al giorno, ci metteresti più di un anno."
     },
     {
+      "id": "009",
       "topic": "coste",
       "page": 74,
       "question": "Come sono le coste del Mar Ligure?",
@@ -77,6 +86,7 @@
       "explanation": "In Liguria le montagne arrivano quasi fino al mare, così la costa è fatta di rocce e scogli che scendono ripidi nell'acqua."
     },
     {
+      "id": "010",
       "topic": "coste",
       "page": 74,
       "question": "Come sono le coste del Mar Tirreno?",
@@ -84,6 +94,7 @@
       "explanation": "Frastagliata vuol dire piena di rientranze e sporgenze, come il bordo di un foglio strappato. Al centro invece la costa è bassa, con lunghe spiagge di sabbia."
     },
     {
+      "id": "011",
       "topic": "coste",
       "page": 74,
       "question": "Quali promontori interrompono le coste basse del Tirreno nel Centro Italia?",
@@ -91,6 +102,7 @@
       "explanation": "Un promontorio è un pezzo di terra alto che si spinge dentro il mare, come un naso che sporge dalla costa. Piombino è in Toscana, il Circeo nel Lazio."
     },
     {
+      "id": "012",
       "topic": "coste",
       "page": 74,
       "question": "Che cosa crea grotte e faraglioni lungo le coste?",
@@ -98,6 +110,7 @@
       "explanation": "Le onde sbattono contro le rocce ogni giorno, per migliaia e migliaia di anni. Piano piano le consumano, come una goccia che scava la pietra: così nascono grotte e faraglioni."
     },
     {
+      "id": "013",
       "topic": "coste",
       "page": 74,
       "question": "Che cosa sono i faraglioni?",
@@ -105,6 +118,7 @@
       "explanation": "Un tempo erano attaccati alla costa. Le onde hanno consumato la roccia intorno e sono rimasti in piedi da soli, come grandi torri di pietra in mezzo al mare."
     },
     {
+      "id": "014",
       "topic": "coste",
       "page": 74,
       "question": "Come sono le coste del Mar Ionio?",
@@ -112,6 +126,7 @@
       "explanation": "La regola è semplice: dove le montagne arrivano fino al mare la costa è alta e fatta di roccia; dove c'è pianura la costa è bassa, con spiagge di sabbia."
     },
     {
+      "id": "015",
       "topic": "coste",
       "page": 75,
       "question": "Come sono le coste del Mare Adriatico?",
@@ -119,6 +134,7 @@
       "explanation": "Lungo l'Adriatico ci sono lunghissime spiagge di sabbia, per esempio quelle della Romagna. Solo in due punti la costa si alza: il Conero, vicino ad Ancona, e il Gargano, lo \"sperone\" dello stivale."
     },
     {
+      "id": "016",
       "topic": "coste",
       "page": 75,
       "question": "Com'è la costa nella parte settentrionale (Alto) del Mare Adriatico?",
@@ -126,6 +142,7 @@
       "explanation": "Settentrionale vuol dire a nord. Lì, intorno a Venezia, la costa è bassa e piena di lagune."
     },
     {
+      "id": "017",
       "topic": "coste",
       "page": 75,
       "question": "Che cos'è una laguna?",
@@ -133,6 +150,7 @@
       "explanation": "Immagina un pezzo di mare separato dal mare aperto da lunghe strisce di sabbia, come un recinto. L'acqua resta salata e calma: è una laguna."
     },
     {
+      "id": "018",
       "topic": "coste",
       "page": 75,
       "question": "Quali sono le lagune più estese d'Italia?",
@@ -140,6 +158,7 @@
       "explanation": "La Laguna veneta è formata da tre lagune vicine: quella di Venezia, quella di Chioggia e quella di Malamocco. Venezia è proprio costruita in mezzo alla laguna. Grado invece si trova in Friuli-Venezia Giulia."
     },
     {
+      "id": "019",
       "topic": "coste",
       "page": 75,
       "question": "Qual è il tipo di costa più diffuso in Italia?",
@@ -147,6 +166,7 @@
       "explanation": "Pensa ai mari: Tirreno al centro, Ionio e quasi tutto l'Adriatico hanno coste basse e sabbiose. Per questo in Italia ci sono così tante spiagge."
     },
     {
+      "id": "020",
       "topic": "isole",
       "page": 75,
       "question": "Quali sono le due isole maggiori del Mediterraneo?",
@@ -154,6 +174,7 @@
       "explanation": "Sono le isole più grandi di tutto il Mar Mediterraneo, e sono tutte e due italiane. La più grande è la Sicilia, subito dopo viene la Sardegna."
     },
     {
+      "id": "021",
       "topic": "isole",
       "page": 75,
       "question": "Che cos'è un arcipelago?",
@@ -161,6 +182,7 @@
       "explanation": "Un'isola da sola è un'isola; tante isole vicine, come una famiglia, formano un arcipelago."
     },
     {
+      "id": "022",
       "topic": "isole",
       "page": 75,
       "question": "Quali arcipelaghi e gruppi di isole si trovano nel Mar Tirreno?",
@@ -168,6 +190,7 @@
       "explanation": "Vanno da nord a sud: il Toscano vicino alla Toscana, le Ponziane vicino al Lazio, il Campano davanti a Napoli (con Capri e Ischia), le Eolie a nord della Sicilia e le Egadi a ovest della Sicilia, vicino a Trapani."
     },
     {
+      "id": "023",
       "topic": "isole",
       "page": 75,
       "question": "Qual è l'isola più grande dell'Arcipelago Toscano?",
@@ -175,6 +198,7 @@
       "explanation": "L'Elba si trova davanti a Piombino, in Toscana. È la più grande dell'arcipelago, che comprende anche isole più piccole come il Giglio e Capraia."
     },
     {
+      "id": "024",
       "topic": "isole",
       "page": 75,
       "question": "A quale arcipelago appartiene l'isola di Ventotene?",
@@ -182,6 +206,7 @@
       "explanation": "Le Isole Ponziane si trovano nel Mar Tirreno, davanti alla costa del Lazio. Ventotene è una di queste piccole isole."
     },
     {
+      "id": "025",
       "topic": "isole",
       "page": 75,
       "question": "Quali isole si trovano lungo le coste della Sardegna?",
@@ -189,6 +214,7 @@
       "explanation": "La Maddalena e l'Asinara sono nel nord della Sardegna, Sant'Antioco nel sud-ovest. Anche le grandi isole hanno intorno le loro isole più piccole."
     },
     {
+      "id": "026",
       "topic": "isole",
       "page": 75,
       "question": "Qual è l'unico arcipelago del Mare Adriatico?",
@@ -196,6 +222,7 @@
       "explanation": "Le coste italiane dell'Adriatico hanno pochissime isole. Le Tremiti si trovano davanti al Gargano, in Puglia, e sono l'unico arcipelago di questo mare."
     },
     {
+      "id": "027",
       "topic": "attivita",
       "page": 76,
       "question": "Qual è l'attività economica più importante delle zone costiere?",
@@ -203,6 +230,7 @@
       "explanation": "D'estate tantissime persone vanno al mare in vacanza. Lavorano per loro alberghi, ristoranti, stabilimenti balneari e negozi: per questo il turismo è così importante sulle coste."
     },
     {
+      "id": "028",
       "topic": "attivita",
       "page": 76,
       "question": "Come hanno modificato le coste gli esseri umani per accogliere i turisti?",
@@ -210,6 +238,7 @@
       "explanation": "Dove prima c'erano solo spiaggia e piante, oggi ci sono case, hotel e lidi con ombrelloni. L'ambiente naturale è cambiato per far posto alle persone in vacanza."
     },
     {
+      "id": "029",
       "topic": "attivita",
       "page": 76,
       "question": "Oltre al turismo, quale altra attività importante si fa sul mare?",
@@ -217,6 +246,7 @@
       "explanation": "I pescatori escono in mare con i pescherecci, le barche da pesca, e portano a terra pesce fresco da vendere."
     },
     {
+      "id": "030",
       "topic": "attivita",
       "page": 76,
       "question": "Che cos'è l'acquacoltura e dove è diffusa?",
@@ -224,6 +254,7 @@
       "explanation": "La parola unisce acqua e coltura, cioè coltivare. Dove nel mare ci sono pochi pesci, le persone li allevano in vasche, un po' come un contadino alleva gli animali nella fattoria."
     },
     {
+      "id": "031",
       "topic": "attivita",
       "page": 76,
       "question": "Perché il mare è un'importante via di comunicazione?",
@@ -231,6 +262,7 @@
       "explanation": "Il mare è come una grande strada d'acqua: navi e traghetti portano persone e merci da un porto all'altro, anche verso le isole e i paesi lontani."
     },
     {
+      "id": "032",
       "topic": "attivita",
       "page": 76,
       "question": "Quali industrie si trovano lungo le coste?",
@@ -238,6 +270,7 @@
       "explanation": "Il petrolio arriva spesso con le navi, quindi conviene lavorarlo vicino ai porti. Anche le navi, ovviamente, si costruiscono e si aggiustano vicino all'acqua."
     },
     {
+      "id": "033",
       "topic": "attivita",
       "page": 76,
       "question": "Che cosa si coltiva sui pendii che si affacciano sul mare?",
@@ -245,6 +278,7 @@
       "explanation": "Vicino al mare il clima è più mite, cioè non fa troppo freddo. Queste piante lo amano: dalla vite si fa il vino, dall'ulivo l'olio, e gli agrumi sono arance e limoni."
     },
     {
+      "id": "034",
       "topic": "attivita",
       "page": 76,
       "question": "Che cosa sono le saline?",
@@ -252,6 +286,7 @@
       "explanation": "Nelle saline entra l'acqua del mare. Siccome le vasche sono basse, il sole riesce a scaldare bene l'acqua."
     },
     {
+      "id": "035",
       "topic": "attivita",
       "page": 76,
       "question": "Come si ottiene il sale nelle saline?",
@@ -259,6 +294,7 @@
       "explanation": "Se lasci al sole un bicchiere d'acqua salata, piano piano l'acqua sparisce e resta il sale. Nelle saline succede la stessa cosa, ma in vasche enormi."
     },
     {
+      "id": "036",
       "topic": "paesaggio",
       "page": 76,
       "question": "Dove la vegetazione delle coste è più ricca e rigogliosa?",
@@ -266,6 +302,7 @@
       "explanation": "Rigogliosa vuol dire piena di piante verdi che crescono bene. Al nord piove di più e la vegetazione è più fitta."
     },
     {
+      "id": "037",
       "topic": "paesaggio",
       "page": 76,
       "question": "Che cos'è la macchia mediterranea e dove si trova?",
@@ -273,6 +310,7 @@
       "explanation": "Si chiama macchia perché vista da lontano sembra una macchia verde e fitta sulle colline vicino al mare. Le sue piante resistono bene al caldo e alla poca pioggia."
     },
     {
+      "id": "038",
       "topic": "paesaggio",
       "page": 76,
       "question": "Quali piante formano la macchia mediterranea?",
@@ -280,6 +318,7 @@
       "explanation": "Molte di queste piante hanno un profumo forte: salvia e timo si usano anche in cucina. Dalla corteccia della quercia da sughero si fanno i tappi delle bottiglie."
     },
     {
+      "id": "039",
       "topic": "paesaggio",
       "page": 76,
       "question": "Quali animali vivono lungo le coste italiane?",
@@ -287,6 +326,7 @@
       "explanation": "L'istrice è un animale coperto di lunghi aculei. Gli uccelli marini vivono vicino all'acqua perché lì trovano il cibo, come pesci e piccoli animali."
     },
     {
+      "id": "040",
       "topic": "paesaggio",
       "page": 76,
       "question": "Quali animali vivono nelle acque del Mar Mediterraneo?",

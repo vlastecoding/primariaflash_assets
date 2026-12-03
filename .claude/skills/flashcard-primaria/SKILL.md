@@ -43,6 +43,8 @@ Le immagini restano nella cartella temporanea: non vanno nel repository.
 
 ## 4. Scrivere le carte
 
+**`id`**: tre cifre, unico nel mazzo (`"001"`, `"002"`…). L'app salva sul dispositivo i progressi del bambino carta per carta usando questo id, quindi: non cambiare mai l'id di una carta esistente, e non riusare mai l'id di una carta cancellata. Una carta nuova prende il numero successivo al più alto presente nel mazzo, ovunque venga inserita in `cards` (anche in mezzo, quindi gli id possono non essere in ordine). Se correggi una carta senza cambiarne il senso tieni il suo id; se la riscrivi del tutto, dalle un id nuovo.
+
 Circa 7–10 carte per pagina di libro, coprendo ogni concetto in grassetto, ogni data, ogni nome e ogni parola nuova.
 
 **`question`**: testo semplice (niente HTML), breve e diretta, come la farebbe la maestra all'interrogazione. Può chiedere due cose collegate ("Quando e perché…?").
@@ -84,6 +86,7 @@ Aggiungi solo fatti sicuri e di cultura generale; non inventare dettagli che il 
   ],
   "cards": [
     {
+      "id": "001",
       "topic": "apparati",
       "page": 6,
       "question": "Che cos'è un apparato (o sistema)?",
@@ -109,7 +112,7 @@ Il Super Ripassone, i conteggi e la ricerca sono calcolati dall'app: non servono
 ## 7. Controlli prima di consegnare
 
 1. JSON valido (`python3 -m json.tool file.json`).
-2. Ogni carta ha `topic`, `page`, `question`, `answer`, `explanation`; ogni `topic` esiste nei `topics`; nessun argomento resta vuoto.
+2. Ogni carta ha `id`, `topic`, `page`, `question`, `answer`, `explanation`; gli `id` sono unici nel mazzo e quelli delle carte già esistenti non sono cambiati (`git diff`); ogni `topic` esiste nei `topics`; nessun argomento resta vuoto.
 3. Nessuna `explanation` cita foto, immagini, cartine, tabelle o pagine (cerca parole come "foto", "guarda", "disegno", "cartina", "pagina", "pag.").
 4. Gli id del mazzo e della materia compaiono nelle liste del livello superiore.
 5. Rileggi le carte confrontandole con le immagini delle pagine: date, nomi e numeri devono corrispondere al libro.

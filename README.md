@@ -81,6 +81,7 @@ All classes, in the order shown in the app. A class with no subjects is shown as
   "topics": [{ "id": "navi", "name": "Le navi" }],
   "cards": [
     {
+      "id": "043",
       "topic": "navi",
       "page": 107,
       "question": "Come navigavano i Fenici all'inizio?",
@@ -93,6 +94,7 @@ All classes, in the order shown in the app. A class with no subjects is shown as
 
 - `wip` (optional): `true` while the deck covers only part of its chapter. The app shows *Nuovi argomenti in arrivo!* under its card count. Remove it when the chapter is complete.
 - `topics`: the filter chips, in order. Each card's `topic` must be one of these ids.
+- `id` (of a card): three digits, unique within the deck (`"001"`, `"002"`…). The app saves each child's progress on their device under this id, so never change a card's id and never reuse the id of a deleted card: a new card takes the next number after the highest one in the deck, wherever it is placed in `cards`.
 - `question`: plain text.
 - `answer` and `explanation`: may contain simple HTML (`<b>`, `<br>`, `<ol><li>`).
 - `explanation` (shown by *Spiegamelo meglio*): written for children, and self-contained. Don't refer to photos, maps or pages of the book, because the app doesn't show them.
@@ -103,7 +105,7 @@ All classes, in the order shown in the app. A class with no subjects is shown as
 
 ## Adding content
 
-- **A card**: add it to the deck's `cards`.
+- **A card**: add it to the deck's `cards`, with the next free `id` (one more than the highest in the deck).
 - **A deck**: create `classes/{class}/subjects/{subject}/decks/{deck}.json` and add its id to the subject's `decks`.
 - **A subject**: create `classes/{class}/subjects/{subject}.json` with at least one deck, and add its id to the class's `subjects` in `classes.json`.
 - **A class**: it's already in `classes.json`; giving it a subject makes it available.
